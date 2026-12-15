@@ -1833,15 +1833,21 @@
         async function initCloudLiveSync() {
             initSameBrowserSync();
             try {
-                if (typeof __firebase_config === "undefined" || !__firebase_config) {
-                    setSyncBadge("Same-Browser Live Only (No Cloud Config)", false);
-                    return;
-                }
+                // Embedded Firebase project configuration for The Way Hotel
+                const DEFAULT_FIREBASE_CONFIG = {
+                    apiKey: "AIzaSyAUJKAYYffyLcEDhC-_X-iKZiKTjqMMM5c",
+                    authDomain: "the-way-hotel.firebaseapp.com",
+                    projectId: "the-way-hotel",
+                    storageBucket: "the-way-hotel.firebasestorage.app",
+                    messagingSenderId: "901363375828",
+                    appId: "1:901363375828:web:07ed276b3a641c606b6541",
+                    measurementId: "G-LD29VHJHB1"
+                };
 
-                const appId = typeof __app_id !== "undefined" ? __app_id : "way-hotel-2027";
-                const firebaseConfig = typeof __firebase_config === "string"
-                    ? JSON.parse(__firebase_config)
-                    : __firebase_config;
+                const appId = typeof __app_id !== "undefined" ? __app_id : "the-way-hotel";
+                const firebaseConfig = (typeof __firebase_config !== "undefined" && __firebase_config)
+                    ? (typeof __firebase_config === "string" ? JSON.parse(__firebase_config) : __firebase_config)
+                    : DEFAULT_FIREBASE_CONFIG;
 
                 const { initializeApp } = await import("https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js");
                 const { getAuth, signInAnonymously, signInWithCustomToken } = await import("https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js");
