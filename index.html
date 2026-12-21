@@ -146,6 +146,16 @@
                 <p class="text-sm text-slate-300">The 2027 Grand Rebuild is live on Roblox. Step inside and check in now.</p>
             </div>
 
+            <!-- Pre-Launch Release Trailer Schedule Card -->
+            <div class="max-w-2xl mx-auto mb-10 px-4 py-3.5 rounded-2xl glass-panel border border-gold-400/30 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs">
+                <div class="flex items-center gap-2.5 text-gold-300 font-mono">
+                    <i class="fa-solid fa-clapperboard text-gold-400"></i>
+                    <span class="font-bold uppercase tracking-wider">Release Video Drop:</span>
+                    <span class="text-white font-semibold">16:00 GMT</span>
+                </div>
+                <span class="text-slate-400 font-mono">2 hours before the <strong class="text-gold-300">18:00 GMT</strong> launch</span>
+            </div>
+
             <!-- Action Buttons -->
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a id="heroRobloxBtn" href="https://www.roblox.com" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-gradient-to-r from-gold-400 to-gold-600 text-obsidian font-bold text-sm sm:text-base tracking-wide shadow-xl hover:brightness-110 transition-all flex items-center justify-center gap-2.5">
@@ -239,14 +249,14 @@
                     <div class="mt-6 pt-4 border-t border-white/10 space-y-2">
                         <div class="flex items-center justify-between text-xs font-mono">
                             <span class="text-sky-300">GYM COMPLETION</span>
-                            <span class="text-sky-300 font-bold">70%</span>
+                            <span id="space-gym-pct" class="text-sky-300 font-bold">70%</span>
                         </div>
                         <div class="w-full h-2 rounded-full bg-white/10 overflow-hidden">
-                            <div class="h-full bg-sky-400 rounded-full" style="width: 70%"></div>
+                            <div id="space-gym-bar" class="h-full bg-sky-400 rounded-full transition-all duration-500" style="width: 70%"></div>
                         </div>
                         <div class="flex items-center justify-between text-[11px] font-mono text-slate-400">
                             <span>SEPARATE FROM POOL</span>
-                            <span>REVEAL DEC 22</span>
+                            <span id="space-gym-status">REVEAL DEC 22</span>
                         </div>
                     </div>
                 </div>
@@ -274,14 +284,14 @@
                     <div class="mt-6 pt-4 border-t border-white/10 space-y-2">
                         <div class="flex items-center justify-between text-xs font-mono">
                             <span class="text-cyan-300">POOL &amp; DECK COMPLETION</span>
-                            <span class="text-cyan-300 font-bold">60%</span>
+                            <span id="space-pool-pct" class="text-emerald-300 font-bold">100%</span>
                         </div>
                         <div class="w-full h-2 rounded-full bg-white/10 overflow-hidden">
-                            <div class="h-full bg-cyan-400 rounded-full" style="width: 60%"></div>
+                            <div id="space-pool-bar" class="h-full bg-emerald-400 rounded-full transition-all duration-500" style="width: 100%"></div>
                         </div>
                         <div class="flex items-center justify-between text-[11px] font-mono text-slate-400">
                             <span>SEPARATE FROM GYM</span>
-                            <span>REVEAL DEC 26</span>
+                            <span id="space-pool-status">FINISHED • REVEAL DEC 26</span>
                         </div>
                     </div>
                 </div>
@@ -309,14 +319,14 @@
                     <div class="mt-6 pt-4 border-t border-white/10 space-y-2">
                         <div class="flex items-center justify-between text-xs font-mono">
                             <span class="text-gold-300">THE GALAXY COMPLETION</span>
-                            <span class="text-emerald-300 font-bold">100%</span>
+                            <span id="space-galaxy-pct" class="text-emerald-300 font-bold">100%</span>
                         </div>
                         <div class="w-full h-2 rounded-full bg-white/10 overflow-hidden">
-                            <div class="h-full bg-emerald-400 rounded-full" style="width: 100%"></div>
+                            <div id="space-galaxy-bar" class="h-full bg-emerald-400 rounded-full transition-all duration-500" style="width: 100%"></div>
                         </div>
                         <div class="flex items-center justify-between text-[11px] font-mono text-slate-400">
                             <span>GROUND FLOOR WEST WING</span>
-                            <span>80 × 220 STUDS</span>
+                            <span id="space-galaxy-status">80 × 220 STUDS</span>
                         </div>
                     </div>
                 </div>
@@ -344,14 +354,14 @@
                     <div class="mt-6 pt-4 border-t border-white/10 space-y-2">
                         <div class="flex items-center justify-between text-xs font-mono">
                             <span class="text-fuchsia-300">NEON DISCO COMPLETION</span>
-                            <span class="text-fuchsia-300 font-bold">45%</span>
+                            <span id="space-disco-pct" class="text-fuchsia-300 font-bold">45%</span>
                         </div>
                         <div class="w-full h-2 rounded-full bg-white/10 overflow-hidden">
-                            <div class="h-full bg-fuchsia-400 rounded-full" style="width: 45%"></div>
+                            <div id="space-disco-bar" class="h-full bg-fuchsia-400 rounded-full transition-all duration-500" style="width: 45%"></div>
                         </div>
                         <div class="flex items-center justify-between text-[11px] font-mono text-slate-400">
                             <span>FLOOR 4 AFTER HOURS</span>
-                            <span>REVEAL JAN 3</span>
+                            <span id="space-disco-status">REVEAL JAN 3</span>
                         </div>
                     </div>
                 </div>
@@ -819,6 +829,29 @@
                             </div>
                             <button type="button" onclick="addPhotoToSelectedTeaser()" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs text-white font-semibold">Add Gallery Photo</button>
                         </div>
+
+                        <div class="pt-4 border-t border-white/10 space-y-3">
+                            <div class="text-xs font-mono text-emerald-300"><i class="fa-solid fa-plus mr-1.5"></i>Add New Teaser Slot (Great for Shutdown Updates!)</div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                                <input id="newTeaserTitle" type="text" placeholder="Slot Title (e.g. Shutdown Day 3 Progress)" class="px-3 py-2 rounded-xl bg-obsidian border border-white/15 text-xs text-white">
+                                <input id="newTeaserDate" type="datetime-local" class="px-3 py-2 rounded-xl bg-obsidian border border-white/15 text-xs text-white">
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                                <select id="newTeaserIcon" class="px-3 py-2 rounded-xl bg-obsidian border border-white/15 text-xs text-white">
+                                    <option value="fa-screwdriver-wrench">Icon: Maintenance</option>
+                                    <option value="fa-helmet-safety">Icon: Construction</option>
+                                    <option value="fa-compact-disc">Icon: Disco</option>
+                                    <option value="fa-cart-shopping">Icon: Way Shop</option>
+                                    <option value="fa-water-ladder">Icon: Pool</option>
+                                    <option value="fa-dumbbell">Icon: Gym</option>
+                                    <option value="fa-door-open">Icon: Grand Opening</option>
+                                </select>
+                                <input id="newTeaserDesc" type="text" placeholder="Short description for this teaser slot..." class="sm:col-span-2 px-3 py-2 rounded-xl bg-obsidian border border-white/15 text-xs text-white">
+                            </div>
+                            <button type="button" onclick="addNewTeaserSlot()" class="px-4 py-2 rounded-xl bg-emerald-500/20 border border-emerald-400/40 hover:bg-emerald-500/30 text-emerald-300 font-semibold text-xs">
+                                <i class="fa-solid fa-plus mr-1.5"></i>Add Teaser Slot
+                            </button>
+                        </div>
                     </div>
 
                     <!-- Tab 3: Progress -->
@@ -849,7 +882,34 @@
                             <label class="block text-xs font-mono text-slate-400 mb-1">Amenities Description</label>
                             <textarea id="editM3Desc" rows="2" class="w-full px-3.5 py-2 rounded-xl bg-obsidian border border-white/15 text-xs text-white"></textarea>
                         </div>
-                        <button type="button" onclick="saveProgressEdits()" class="px-4 py-2 rounded-xl bg-gold-500 text-obsidian font-bold text-xs">Save Progress</button>
+
+                        <div class="pt-3 border-t border-white/10 space-y-3">
+                            <div class="text-xs font-mono text-gold-300">Individual Space Progress Bars</div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <div class="p-3 rounded-xl bg-obsidian/70 border border-sky-400/20 space-y-2">
+                                    <div class="text-[11px] font-mono text-sky-300 font-bold">Mega Gym &amp; Wellness</div>
+                                    <input id="editSpaceGymPct" type="number" min="0" max="100" placeholder="%" class="w-full px-3 py-1.5 rounded-lg bg-obsidian border border-white/15 text-xs text-white">
+                                    <input id="editSpaceGymStatus" type="text" placeholder="Status label" class="w-full px-3 py-1.5 rounded-lg bg-obsidian border border-white/15 text-xs text-white">
+                                </div>
+                                <div class="p-3 rounded-xl bg-obsidian/70 border border-cyan-400/20 space-y-2">
+                                    <div class="text-[11px] font-mono text-cyan-300 font-bold">Underground Pool &amp; Deck</div>
+                                    <input id="editSpacePoolPct" type="number" min="0" max="100" placeholder="%" class="w-full px-3 py-1.5 rounded-lg bg-obsidian border border-white/15 text-xs text-white">
+                                    <input id="editSpacePoolStatus" type="text" placeholder="Status label" class="w-full px-3 py-1.5 rounded-lg bg-obsidian border border-white/15 text-xs text-white">
+                                </div>
+                                <div class="p-3 rounded-xl bg-obsidian/70 border border-gold-400/20 space-y-2">
+                                    <div class="text-[11px] font-mono text-gold-300 font-bold">The Galaxy Restaurant</div>
+                                    <input id="editSpaceGalaxyPct" type="number" min="0" max="100" placeholder="%" class="w-full px-3 py-1.5 rounded-lg bg-obsidian border border-white/15 text-xs text-white">
+                                    <input id="editSpaceGalaxyStatus" type="text" placeholder="Status label" class="w-full px-3 py-1.5 rounded-lg bg-obsidian border border-white/15 text-xs text-white">
+                                </div>
+                                <div class="p-3 rounded-xl bg-obsidian/70 border border-fuchsia-400/20 space-y-2">
+                                    <div class="text-[11px] font-mono text-fuchsia-300 font-bold">Two-Story Neon Disco</div>
+                                    <input id="editSpaceDiscoPct" type="number" min="0" max="100" placeholder="%" class="w-full px-3 py-1.5 rounded-lg bg-obsidian border border-white/15 text-xs text-white">
+                                    <input id="editSpaceDiscoStatus" type="text" placeholder="Status label" class="w-full px-3 py-1.5 rounded-lg bg-obsidian border border-white/15 text-xs text-white">
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="button" onclick="saveProgressEdits()" class="px-4 py-2 rounded-xl bg-gold-500 text-obsidian font-bold text-xs">Save All Progress</button>
                     </div>
 
                     <!-- Tab 4: Links, Timer & Security -->
@@ -1099,13 +1159,13 @@
             },
             {
                 id: 6,
-                title: "Final Renovations & Live Stress Test (Jan 1–8)",
-                shortTitle: "Final Renovations (Jan 1–8)",
-                releaseDate: "2026-12-30T18:00:00Z",
-                dateLabel: "Unlocks Dec 30, 2026 • 18:00 GMT",
-                icon: "fa-helmet-safety",
+                title: "Shutdown Begins — Final Renovations & Bug Fixes (Dec 28)",
+                shortTitle: "Shutdown Begins (Dec 28)",
+                releaseDate: "2026-12-28T18:00:00Z",
+                dateLabel: "Unlocks Dec 28, 2026 • 18:00 GMT",
+                icon: "fa-screwdriver-wrench",
                 type: "locked",
-                description: "The Way Hotel enters its final private renovation week from January 1 to January 8 ahead of the Grand Reopening."
+                description: "The current hotel map closes on December 28 as we move into our 12-day final renovation, bug-fixing, and private stress-test window ahead of January 9."
             },
             {
                 id: 7,
@@ -1119,6 +1179,26 @@
             },
             {
                 id: 8,
+                title: "Mid-Shutdown Progress: Way Self-Checkout Shop",
+                shortTitle: "Way Self-Checkout Shop",
+                releaseDate: "2027-01-05T18:00:00Z",
+                dateLabel: "Unlocks Jan 5, 2027 • 18:00 GMT",
+                icon: "fa-cart-shopping",
+                type: "locked",
+                description: "Sneak peek at the brand-new self-checkout hotel shop stocked with snacks, drinks, breakfast essentials, and Walkers crisps."
+            },
+            {
+                id: 9,
+                title: "Final Stress Test & Server Polish",
+                shortTitle: "Final Stress Test",
+                releaseDate: "2027-01-07T18:00:00Z",
+                dateLabel: "Unlocks Jan 7, 2027 • 18:00 GMT",
+                icon: "fa-helmet-safety",
+                type: "locked",
+                description: "Last round of bug squashing, lighting checks, and stress-testing before launch day."
+            },
+            {
+                id: 10,
                 title: "24 Hours Until Grand Reopening",
                 shortTitle: "24 Hours Until Grand Reopening",
                 releaseDate: "2027-01-08T18:00:00Z",
@@ -1131,12 +1211,28 @@
 
         const defaultAnnouncements = [
             {
+                id: 3,
+                tag: "IMPORTANT",
+                title: "Temporary Shutdown: Dec 28 – Jan 9 Ahead of Grand Reopening",
+                body: "The current hotel map will temporarily shut down from December 28, 2026 through January 9, 2027 for final bug fixes, stress-testing, and polish. Doors to the 2027 Grand Rebuild officially open on Saturday, January 9, 2027 at 18:00 GMT!",
+                time: "Dec 21, 2026",
+                pinned: true
+            },
+            {
+                id: 2,
+                tag: "PROGRESS UPDATE",
+                title: "Swimming Pool Complete & Basement Almost Finished!",
+                body: "The Underground Pool & Recovery Deck is now 100% finished! The rest of the Basement Floor is almost complete as we keep pushing ahead toward the January 9, 2027 Grand Reopening.",
+                time: "Dec 18, 2026",
+                pinned: false
+            },
+            {
                 id: 1,
                 tag: "FLOOR COMPLETE",
                 title: "Floor 3 Guest Rooms Are Now Finished!",
                 body: "Floors 1, 2, and 3 guest rooms are now finished! Separate detail cards for the Mega Gym and Underground Pool are also live below.",
                 time: "Dec 17, 2026",
-                pinned: true
+                pinned: false
             }
         ];
 
@@ -1160,12 +1256,20 @@
         let vipPreorderCount = Number(localStorage.getItem('twh_vip_preorder_count')) || 19;
         let savedVipUsername = localStorage.getItem('twh_vip_username') || '';
         let progressData = JSON.parse(localStorage.getItem('twh_progress_v1')) || {
-            overallBanner: "January 9, 2027 Launch On Track — Floor 3 Finished!",
+            overallBanner: "Temporary Shutdown: Dec 28 – Jan 9 • Launch On Track!",
             m2Pct: 100,
             m2Status: "Floor 3 Finished",
             m2Desc: "Floors 1, 2, and now Floor 3 guest rooms are finished with keycard doors and Flow² fire alarms wired; Snug, Twin & Deluxe Rooms complete.",
             m3Pct: 65,
-            m3Desc: "Separate Mega Gym & Wellness Center, Underground Pool & Recovery Deck, Floor 4 Disco, and private stress-test week (Jan 1–8) ahead of launch."
+            m3Desc: "Separate Mega Gym & Wellness Center, Underground Pool & Recovery Deck, Floor 4 Disco, and private shutdown/stress-test window (Dec 28–Jan 9) ahead of launch.",
+            gymPct: 70,
+            gymStatus: "REVEAL DEC 22",
+            poolPct: 100,
+            poolStatus: "FINISHED • REVEAL DEC 26",
+            galaxyPct: 100,
+            galaxyStatus: "80 × 220 STUDS",
+            discoPct: 45,
+            discoStatus: "REVEAL JAN 3"
         };
 
         function applySiteSettings() {
@@ -1177,15 +1281,350 @@
             }
         }
 
+        function showDevToast(msg) {
+            const el = document.getElementById('devToastMsg');
+            if (!el) return;
+            el.textContent = msg;
+            clearTimeout(window.__devToastTimer);
+            window.__devToastTimer = setTimeout(() => {
+                el.textContent = '';
+            }, 4000);
+        }
+
+        function toggleDevMode() {
+            devPreviewMode = !devPreviewMode;
+            const label = document.getElementById('devToggleLabel');
+            if (label) label.textContent = `Dev Preview: ${devPreviewMode ? 'ON' : 'OFF'}`;
+            renderTeasers();
+        }
+
+        function openDevSettings() {
+            const modal = document.getElementById('devSettingsModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            if (isDevAuthenticated) {
+                document.getElementById('devLoginForm').classList.add('hidden');
+                document.getElementById('devEditorPanel').classList.remove('hidden');
+                populateDevEditor();
+            } else {
+                document.getElementById('devLoginForm').classList.remove('hidden');
+                document.getElementById('devEditorPanel').classList.add('hidden');
+            }
+        }
+
+        function closeDevSettings() {
+            const modal = document.getElementById('devSettingsModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        async function handleDevLogin(e) {
+            e.preventDefault();
+            const errEl = document.getElementById('devLoginError');
+            if (Date.now() < lockoutUntil) {
+                errEl.textContent = `Too many attempts. Try again in ${Math.ceil((lockoutUntil - Date.now()) / 1000)}s.`;
+                errEl.classList.remove('hidden');
+                return;
+            }
+            const u = document.getElementById('devUserInput').value.trim();
+            const p = document.getElementById('devPassInput').value;
+            const ok = await verifyCredentials(u, p);
+            if (ok) {
+                isDevAuthenticated = true;
+                failedAttempts = 0;
+                errEl.classList.add('hidden');
+                document.getElementById('devLoginForm').classList.add('hidden');
+                document.getElementById('devEditorPanel').classList.remove('hidden');
+                populateDevEditor();
+            } else {
+                failedAttempts++;
+                if (failedAttempts >= 5) {
+                    lockoutUntil = Date.now() + 30000;
+                    errEl.textContent = "Too many failed attempts. Locked for 30s.";
+                } else {
+                    errEl.textContent = "Invalid username or passphrase.";
+                }
+                errEl.classList.remove('hidden');
+            }
+        }
+
+        function logoutDev() {
+            isDevAuthenticated = false;
+            document.getElementById('devEditorPanel').classList.add('hidden');
+            document.getElementById('devLoginForm').classList.remove('hidden');
+            document.getElementById('devPassInput').value = '';
+        }
+
+        function switchDevTab(tab) {
+            ['announcements', 'teasers', 'progress', 'site'].forEach(name => {
+                const pane = document.getElementById(`devPane-${name}`);
+                const btn = document.getElementById(`devTab-${name}`);
+                if (pane) pane.classList.toggle('hidden', name !== tab);
+                if (btn) {
+                    btn.className = (name === tab)
+                        ? 'px-3.5 py-2 rounded-xl bg-gold-500 text-obsidian font-bold text-xs'
+                        : 'px-3.5 py-2 rounded-xl bg-white/10 text-slate-300 hover:text-white font-semibold text-xs';
+                }
+            });
+        }
+
+        function isTeaserReleased(t) {
+            if (devPreviewMode) return true;
+            if (!t || !t.releaseDate) return false;
+            return Date.now() >= new Date(t.releaseDate).getTime();
+        }
+
+        function renderAnnouncements() {
+            const banner = document.getElementById('liveAnnouncementBanner');
+            const pinned = announcements.find(a => a.pinned) || announcements[0];
+            if (pinned && banner) {
+                banner.classList.remove('hidden');
+                document.getElementById('annBadge').textContent = pinned.tag || 'UPDATE';
+                document.getElementById('annTitle').textContent = pinned.title || '';
+                document.getElementById('annBody').textContent = pinned.body || '';
+                document.getElementById('annTime').textContent = pinned.time || '';
+            } else if (banner) {
+                banner.classList.add('hidden');
+            }
+
+            const countBadge = document.getElementById('annCountBadge');
+            if (countBadge) {
+                countBadge.textContent = `${announcements.length} Active Notice${announcements.length === 1 ? '' : 's'}`;
+            }
+
+            const feed = document.getElementById('announcementsFeed');
+            if (feed) {
+                feed.innerHTML = announcements.map(a => `
+                    <div class="glass-card rounded-2xl p-5 flex flex-col justify-between ${a.pinned ? 'border-gold-400/40' : ''}">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="px-2.5 py-0.5 rounded-full ${a.pinned ? 'bg-gold-500 text-obsidian' : 'bg-white/10 text-gold-300'} font-mono font-bold text-[10px] uppercase tracking-wider">${a.tag || 'UPDATE'}</span>
+                                <span class="text-[11px] font-mono text-slate-400">${a.time || ''}</span>
+                            </div>
+                            <h3 class="font-serif text-lg font-bold text-white mb-2">${a.title || ''}</h3>
+                            <p class="text-xs text-slate-300 leading-relaxed">${a.body || ''}</p>
+                        </div>
+                        ${a.pinned ? '<div class="mt-4 pt-3 border-t border-white/10 text-[10px] font-mono text-gold-400 uppercase tracking-wider"><i class="fa-solid fa-thumbtack mr-1"></i>Pinned to Top Banner</div>' : ''}
+                    </div>
+                `).join('');
+            }
+
+            const devList = document.getElementById('devAnnouncementsList');
+            if (devList) {
+                devList.innerHTML = announcements.map(a => `
+                    <div class="p-3 rounded-xl bg-obsidian/70 border border-white/10 flex items-center justify-between gap-3">
+                        <div class="min-w-0">
+                            <div class="text-xs font-semibold text-white truncate">${a.pinned ? '📌 ' : ''}${a.title}</div>
+                            <div class="text-[10px] font-mono text-slate-400">${a.tag} • ${a.time}</div>
+                        </div>
+                        <div class="flex items-center gap-1.5 shrink-0">
+                            ${!a.pinned ? `<button type="button" onclick="pinAnnouncement(${a.id})" class="px-2.5 py-1 rounded-lg bg-gold-500/20 text-gold-300 text-[10px] font-mono">Pin</button>` : ''}
+                            <button type="button" onclick="deleteAnnouncement(${a.id})" class="px-2.5 py-1 rounded-lg bg-rose-500/20 text-rose-300 text-[10px] font-mono">Delete</button>
+                        </div>
+                    </div>
+                `).join('');
+            }
+        }
+
+        function renderTeasers() {
+            const grid = document.getElementById('teaserGrid');
+            if (!grid) return;
+
+            let releasedCount = 0;
+            grid.innerHTML = teasers.map(t => {
+                const released = isTeaserReleased(t);
+                if (released) releasedCount++;
+                const imgSrc = t.imageSrc || '';
+                const hasImg = released && imgSrc;
+                return `
+                    <div onclick="openTeaserModal(${t.id})" class="glass-card rounded-2xl overflow-hidden cursor-pointer flex flex-col justify-between ${released ? 'border-gold-400/30' : 'opacity-85'}">
+                        <div class="h-44 bg-navy/80 relative flex items-center justify-center overflow-hidden">
+                            ${hasImg
+                                ? `<img src="${imgSrc}" onerror="if('${t.fallbackSrc || ''}') this.src='${t.fallbackSrc || ''}';" alt="${t.title}" class="w-full h-full object-cover">`
+                                : `<div class="text-center p-4">
+                                    <i class="fa-solid ${t.icon || 'fa-lock'} text-3xl ${released ? 'text-gold-400' : 'text-slate-500'} mb-2"></i>
+                                    <div class="text-[10px] font-mono uppercase tracking-widest ${released ? 'text-gold-300' : 'text-slate-400'}">${released ? 'Sneak Peek Ready' : 'Locked Teaser'}</div>
+                                   </div>`
+                            }
+                            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-obsidian/85 border border-white/15 font-mono text-[10px] text-gold-300 uppercase">Teaser #${t.id}</span>
+                        </div>
+                        <div class="p-4 flex-1 flex flex-col justify-between">
+                            <div>
+                                <h3 class="font-serif text-base font-bold text-white mb-1.5">${t.shortTitle || t.title}</h3>
+                                <p class="text-[11px] font-mono ${released ? 'text-emerald-300' : 'text-slate-400'}">${t.dateLabel || ''}</p>
+                            </div>
+                            <div class="mt-3 pt-2.5 border-t border-white/10 text-[11px] font-semibold ${released ? 'text-gold-400' : 'text-slate-400'} flex items-center justify-between">
+                                <span>${released ? 'View Sneak Peek' : 'Unlocks Soon'}</span>
+                                <i class="fa-solid ${released ? 'fa-arrow-right' : 'fa-lock'}"></i>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            const label = document.getElementById('releasedCountLabel');
+            if (label) label.textContent = `${releasedCount} / ${teasers.length}`;
+        }
+
+        function openTeaserModal(id) {
+            const t = teasers.find(item => item.id === id);
+            if (!t) return;
+            const released = isTeaserReleased(t);
+            document.getElementById('modalBadge').textContent = `TEASER #${t.id}`;
+            document.getElementById('modalTitle').textContent = t.title;
+            document.getElementById('modalDate').textContent = t.dateLabel || '';
+            document.getElementById('modalDescription').textContent = released
+                ? (t.description || '')
+                : `This teaser unlocks on ${t.dateLabel || 'its scheduled date'}. Check back soon!`;
+
+            const visual = document.getElementById('modalVisualArea');
+            if (released && Array.isArray(t.gallery) && t.gallery.length > 0) {
+                visual.innerHTML = `<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">${t.gallery.map(g => `
+                    <div class="rounded-2xl overflow-hidden border border-white/10 bg-obsidian/60 cursor-pointer" onclick="openLightbox('${g.src}', '${(g.caption || g.label || '').replace(/'/g, "\\'")}')">
+                        <img src="${g.src}" onerror="if('${g.fallbackSrc || ''}') this.src='${g.fallbackSrc || ''}';" class="w-full h-44 object-cover">
+                        <div class="p-2.5 text-xs text-slate-300 font-medium">${g.label || ''}</div>
+                    </div>
+                `).join('')}</div>`;
+            } else if (released && t.imageSrc) {
+                visual.innerHTML = `<div class="rounded-2xl overflow-hidden border border-white/10 cursor-pointer" onclick="openLightbox('${t.imageSrc}', '${(t.imageCaption || t.title).replace(/'/g, "\\'")}')">
+                    <img src="${t.imageSrc}" onerror="if('${t.fallbackSrc || ''}') this.src='${t.fallbackSrc || ''}';" class="w-full max-h-[420px] object-cover">
+                    ${t.imageCaption ? `<div class="p-3 text-xs text-slate-300 bg-obsidian/80">${t.imageCaption}</div>` : ''}
+                </div>`;
+            } else {
+                visual.innerHTML = `<div class="rounded-2xl p-12 bg-navy/60 border border-white/10 text-center">
+                    <i class="fa-solid ${t.icon || 'fa-lock'} text-5xl text-gold-400/70 mb-3"></i>
+                    <div class="text-sm font-mono text-slate-300">${released ? 'Visual coming soon' : 'Locked until release date'}</div>
+                </div>`;
+            }
+
+            const modal = document.getElementById('teaserModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeTeaserModal() {
+            const modal = document.getElementById('teaserModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function openLightbox(src, caption) {
+            document.getElementById('lightboxImg').src = src;
+            document.getElementById('lightboxCaption').textContent = caption || '';
+            const modal = document.getElementById('lightboxModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeLightbox() {
+            const modal = document.getElementById('lightboxModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        const eraDetails = [
+            {
+                key: 'triple-tree',
+                badge: 'CHAPTER I • LATE 2022',
+                title: 'Triple Tree Hotel',
+                story: 'Where it all started. Founded by vendel05 with PinkArmf0ll helping from day one, featuring a 100% custom-built original map.',
+                highlights: ['Original custom hotel build', 'Founded by vendel05 & PinkArmf0ll', 'Laid the foundation for every future era']
+            },
+            {
+                key: 'lodge-way',
+                badge: 'CHAPTER II • 2024 EXPANSION',
+                title: 'Lodge Way Hotel',
+                story: 'Transitioned to a Travelodge-inspired hotel—giving The Way Hotel its iconic name—and expanded into a massive world with highways, ferry rides, and exploration routes.',
+                highlights: ['Gave The Way Hotel its name', 'Added highways & ferry rides', 'Biggest map expansion of its time']
+            },
+            {
+                key: 'modern-era',
+                badge: 'CHAPTER III • 2025 – PRESENT',
+                title: 'The Modern Era',
+                story: 'Moved to our current hotel map in 2025, welcoming guests every day while laying the groundwork for our next big leap before its Dec 28 – Jan 9 shutdown.',
+                highlights: ['Refined daily guest operations', 'Strong community growth', 'Retiring Dec 28, 2026 for the Grand Rebuild']
+            },
+            {
+                key: 'rebuild-2027',
+                badge: 'CHAPTER IV • JAN 9, 2027',
+                title: '2027 Grand Rebuild',
+                story: 'A brand-new 320 × 220 stud flagship hotel featuring The Galaxy, redesigned Snug/Twin/Deluxe rooms, separate Mega Gym & Underground Pool, Way Self-Checkout Shop, and Two-Story Neon Disco.',
+                highlights: ['Floors 1–3 Guest Rooms finished', 'Underground Pool 100% finished', 'Opens Saturday, January 9, 2027 at 18:00 GMT']
+            }
+        ];
+        let currentEraIndex = 0;
+
+        function openEraModal(key) {
+            const idx = eraDetails.findIndex(e => e.key === key);
+            currentEraIndex = idx >= 0 ? idx : 0;
+            renderEraModal();
+            const modal = document.getElementById('eraModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function renderEraModal() {
+            const era = eraDetails[currentEraIndex];
+            document.getElementById('eraModalBadge').textContent = era.badge;
+            document.getElementById('eraModalTitle').textContent = era.title;
+            document.getElementById('eraModalStory').textContent = era.story;
+            document.getElementById('eraModalHighlights').innerHTML = era.highlights
+                .map(h => `<li class="flex items-start gap-2"><i class="fa-solid fa-check text-gold-400 mt-0.5"></i><span>${h}</span></li>`)
+                .join('');
+        }
+
+        function navigateEra(dir) {
+            currentEraIndex = (currentEraIndex + dir + eraDetails.length) % eraDetails.length;
+            renderEraModal();
+        }
+
+        function closeEraModal() {
+            const modal = document.getElementById('eraModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function updateTimers() {
+            const target = new Date(siteSettings.launchIso || DEFAULT_LAUNCH_ISO).getTime();
+            const diff = target - Date.now();
+            const container = document.getElementById('countdownContainer');
+            const liveBanner = document.getElementById('launchLiveBanner');
+
+            if (diff <= 0) {
+                if (container) container.classList.add('hidden');
+                if (liveBanner) liveBanner.classList.remove('hidden');
+                return;
+            }
+
+            if (container) container.classList.remove('hidden');
+            if (liveBanner) liveBanner.classList.add('hidden');
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+            const mins = Math.floor((diff / (1000 * 60)) % 60);
+            const secs = Math.floor((diff / 1000) % 60);
+
+            document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+            document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('cd-minutes').textContent = String(mins).padStart(2, '0');
+            document.getElementById('cd-seconds').textContent = String(secs).padStart(2, '0');
+        }
+
+        function populateDevTeaserDropdown() {
+            const sel = document.getElementById('editTeaserSelect');
+            if (!sel) return;
+            const prev = sel.value;
+            sel.innerHTML = teasers.map(t => `<option value="${t.id}">#${t.id} — ${t.title}</option>`).join('');
+            if (prev && teasers.some(t => String(t.id) === String(prev))) sel.value = prev;
+            loadTeaserIntoEditor();
+        }
+
         function triggerHypeBell() {
             if (!userHypeBelled) {
                 hypeCount++;
                 userHypeBelled = true;
                 localStorage.setItem('twh_hype_count', String(hypeCount));
                 localStorage.setItem('twh_user_belled', 'true');
-            } else {
-                hypeCount++;
-                localStorage.setItem('twh_hype_count', String(hypeCount));
             }
             const btn = document.getElementById('hypeBtn');
             btn.classList.add('bg-gold-500/20', 'border-gold-400', 'scale-105');
@@ -1244,606 +1683,22 @@
             document.getElementById('m2-desc').textContent = progressData.m2Desc;
             document.getElementById('m3-bar').style.width = `${pct3}%`;
             document.getElementById('m3-desc').textContent = progressData.m3Desc;
-        }
 
-        // Render top pinned announcement banner, latest announcements feed, and dev list
-        function renderAnnouncements() {
-            try {
-                const list = Array.isArray(announcements) ? announcements : [];
-                const bannerEl = document.getElementById('liveAnnouncementBanner');
-                const pinned = list.find(a => a && a.pinned) || list[0] || null;
-
-                if (bannerEl) {
-                    if (pinned) {
-                        const badgeEl = document.getElementById('annBadge');
-                        const titleEl = document.getElementById('annTitle');
-                        const bodyEl = document.getElementById('annBody');
-                        const timeEl = document.getElementById('annTime');
-                        if (badgeEl) badgeEl.textContent = pinned.tag || 'UPDATE';
-                        if (titleEl) titleEl.textContent = pinned.title || '';
-                        if (bodyEl) bodyEl.textContent = pinned.body || '';
-                        if (timeEl) timeEl.textContent = pinned.time || '';
-                        bannerEl.classList.remove('hidden');
-                    } else {
-                        bannerEl.classList.add('hidden');
-                    }
-                }
-
-                const countBadge = document.getElementById('annCountBadge');
-                if (countBadge) {
-                    countBadge.textContent = `${list.length} Active Notice${list.length === 1 ? '' : 's'}`;
-                }
-
-                const feedEl = document.getElementById('announcementsFeed');
-                if (feedEl) {
-                    if (list.length === 0) {
-                        feedEl.innerHTML = `
-                            <div class="glass-card rounded-2xl p-6 text-xs text-slate-400 col-span-full">
-                                No announcements posted yet.
-                            </div>
-                        `;
-                    } else {
-                        feedEl.innerHTML = list.map(item => `
-                            <article class="glass-card rounded-2xl p-6 flex flex-col justify-between ${item.pinned ? 'border-gold-400/40' : ''}">
-                                <div>
-                                    <div class="flex items-center justify-between gap-2 mb-3">
-                                        <span class="px-2.5 py-0.5 rounded-full bg-gold-500/15 border border-gold-400/35 text-gold-300 font-mono text-[10px] uppercase tracking-wider">
-                                            ${item.tag || 'UPDATE'}
-                                        </span>
-                                        <span class="text-[11px] font-mono text-slate-400">${item.time || ''}</span>
-                                    </div>
-                                    <h3 class="font-serif text-lg font-bold text-white mb-2">${item.title || ''}</h3>
-                                    <p class="text-xs text-slate-300 leading-relaxed">${item.body || ''}</p>
-                                </div>
-                                ${item.pinned ? '<div class="mt-4 pt-3 border-t border-white/10 text-[10px] font-mono uppercase tracking-wider text-gold-400"><i class="fa-solid fa-thumbtack mr-1.5"></i>Pinned Notice</div>' : ''}
-                            </article>
-                        `).join('');
-                    }
-                }
-
-                const devListEl = document.getElementById('devAnnouncementsList');
-                if (devListEl && isDevAuthenticated) {
-                    devListEl.innerHTML = list.map(item => `
-                        <div class="p-3 rounded-xl bg-obsidian/80 border border-white/10 flex items-center justify-between gap-3 text-xs">
-                            <div class="min-w-0">
-                                <div class="font-bold text-white truncate">[${item.tag || 'UPDATE'}] ${item.title || ''}</div>
-                                <div class="text-slate-400 truncate">${item.body || ''}</div>
-                            </div>
-                            <div class="flex items-center gap-1.5 shrink-0">
-                                <button type="button" onclick="pinAnnouncement(${item.id})" class="px-2.5 py-1 rounded-lg ${item.pinned ? 'bg-gold-500 text-obsidian font-bold' : 'bg-white/10 text-slate-200'} text-[10px] font-mono">
-                                    ${item.pinned ? 'Pinned' : 'Pin'}
-                                </button>
-                                <button type="button" onclick="deleteAnnouncement(${item.id})" class="px-2.5 py-1 rounded-lg bg-rose-500/20 text-rose-300 text-[10px] font-mono">
-                                    Delete
-                                </button>
-                            </div>
-                        </div>
-                    `).join('');
-                }
-            } catch (err) {
-                console.warn('Failed to render announcements:', err);
-            }
-        }
-
-        function isTeaserReleased(teaser) {
-            return Date.now() >= new Date(teaser.releaseDate).getTime();
-        }
-
-        function formatRemaining(ms) {
-            if (ms <= 0) return "Unlocking...";
-            const totalSec = Math.floor(ms / 1000);
-            const d = Math.floor(totalSec / 86400);
-            const h = Math.floor((totalSec % 86400) / 3600);
-            const m = Math.floor((totalSec % 3600) / 60);
-            const s = totalSec % 60;
-            if (d > 0) return `${d}d ${h}h ${m}m`;
-            return `${String(h).padStart(2, '0')}h ${String(m).padStart(2, '0')}m ${String(s).padStart(2, '0')}s`;
-        }
-
-        // Update Main Countdown + Per-Teaser Timers
-        function updateTimers() {
-            const now = Date.now();
-            const launchMs = new Date(siteSettings.launchIso || DEFAULT_LAUNCH_ISO).getTime();
-            const diff = launchMs - now;
-
-            if (diff <= 0) {
-                document.getElementById('countdownContainer').classList.add('hidden');
-                document.getElementById('launchLiveBanner').classList.remove('hidden');
-            } else {
-                document.getElementById('countdownContainer').classList.remove('hidden');
-                document.getElementById('launchLiveBanner').classList.add('hidden');
-                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
-                const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
-                const minutes = Math.floor((diff / 1000 / 60) % 60);
-                const seconds = Math.floor((diff / 1000) % 60);
-
-                document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
-                document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
-                document.getElementById('cd-minutes').textContent = String(minutes).padStart(2, '0');
-                document.getElementById('cd-seconds').textContent = String(seconds).padStart(2, '0');
-            }
-
-            let needsRerender = false;
-            teasers.forEach(t => {
-                const timerEl = document.getElementById(`teaser-timer-${t.id}`);
-                const rem = new Date(t.releaseDate).getTime() - now;
-                if (timerEl) {
-                    if (rem <= 0) {
-                        needsRerender = true;
-                    } else {
-                        timerEl.textContent = formatRemaining(rem);
-                    }
-                }
-            });
-
-            if (needsRerender) {
-                renderTeasers();
-            }
-        }
-
-        // Render Clean 4-Column Teaser Grid
-        function renderTeasers() {
-            const grid = document.getElementById('teaserGrid');
-            grid.innerHTML = '';
-
-            let releasedCount = 0;
-
-            teasers.forEach(teaser => {
-                const released = isTeaserReleased(teaser);
-                if (released) releasedCount++;
-                const accessible = released || devPreviewMode;
-
-                const card = document.createElement('div');
-                card.className = `glass-card rounded-2xl overflow-hidden flex flex-col justify-between ${accessible ? 'cursor-pointer group' : 'opacity-85'}`;
-
-                if (accessible) {
-                    card.onclick = () => openTeaserModal(teaser.id);
-                    const imgSrc = teaser.imageSrc || `https://placehold.co/800x450/0E131F/E5C158?text=Teaser+%23${teaser.id}`;
-                    const altLocalSrc = teaser.fallbackSrc || '';
-                    const placeholderUrl = `https://placehold.co/800x450/0E131F/E5C158?text=${encodeURIComponent(teaser.shortTitle)}`;
-
-                    card.innerHTML = `
-                        <div>
-                            <div class="relative h-44 w-full overflow-hidden border-b border-white/10 bg-navy">
-                                <img src="${imgSrc}" data-alt-src="${altLocalSrc}" data-placeholder="${placeholderUrl}" alt="${teaser.shortTitle}" onerror="handleImageFallback(this)" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                                <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent"></div>
-                                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-obsidian/85 border border-gold-400/40 text-gold-300 text-[11px] font-mono">
-                                    TEASER #${teaser.id}
-                                </span>
-                                <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-[10px] font-mono uppercase">
-                                    ${released ? 'RELEASED' : 'DEV PREVIEW'}
-                                </span>
-                            </div>
-                            <div class="p-5">
-                                <h3 class="font-serif font-bold text-lg text-white group-hover:text-gold-300 transition-colors mb-1.5">
-                                    ${teaser.shortTitle}
-                                </h3>
-                                <p class="text-xs font-mono text-slate-400">${teaser.dateLabel}</p>
-                            </div>
-                        </div>
-                        <div class="px-5 py-3.5 border-t border-white/10 flex items-center justify-between text-xs">
-                            <span class="font-semibold text-gold-400">
-                                ${teaser.gallery ? 'View Gallery (4 Photos)' : 'View Teaser'}
-                            </span>
-                            <i class="fa-solid fa-arrow-right text-gold-400 group-hover:translate-x-1 transition-transform"></i>
-                        </div>
-                    `;
-                } else {
-                    const remaining = new Date(teaser.releaseDate).getTime() - Date.now();
-                    card.innerHTML = `
-                        <div class="p-6 flex flex-col items-center text-center justify-center h-full min-h-[270px]">
-                            <div class="w-12 h-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-slate-400 mb-4">
-                                <i class="fa-solid ${teaser.icon || 'fa-lock'} text-lg"></i>
-                            </div>
-                            <span class="text-[11px] font-mono uppercase tracking-widest text-slate-500 mb-1">TEASER #${teaser.id} • LOCKED</span>
-                            <h3 class="font-serif font-bold text-base text-slate-300 mb-3">${teaser.shortTitle}</h3>
-                            <div class="px-3 py-1.5 rounded-xl bg-obsidian/90 border border-gold-500/25 text-xs font-mono text-gold-300">
-                                <i class="fa-regular fa-clock mr-1.5"></i><span id="teaser-timer-${teaser.id}">${formatRemaining(remaining)}</span>
-                            </div>
-                            <p class="text-[11px] font-mono text-slate-500 mt-3">${teaser.dateLabel}</p>
-                        </div>
-                    `;
-                }
-
-                grid.appendChild(card);
-            });
-
-            document.getElementById('releasedCountLabel').textContent = `${releasedCount} / ${teasers.length}`;
-        }
-
-        function toggleDevMode() {
-            devPreviewMode = !devPreviewMode;
-            const label = document.getElementById('devToggleLabel');
-            const btn = document.getElementById('devToggleBtn');
-            label.textContent = devPreviewMode ? 'Dev Preview: ON' : 'Dev Preview: OFF';
-            if (devPreviewMode) {
-                btn.classList.add('bg-gold-500', 'text-obsidian', 'font-bold');
-                btn.classList.remove('bg-gold-500/10', 'text-gold-300');
-            } else {
-                btn.classList.remove('bg-gold-500', 'text-obsidian', 'font-bold');
-                btn.classList.add('bg-gold-500/10', 'text-gold-300');
-            }
-            renderTeasers();
-        }
-
-        // Teaser Modal Logic
-        function openTeaserModal(id) {
-            const teaser = teasers.find(t => t.id === id);
-            if (!teaser) return;
-
-            const released = isTeaserReleased(teaser);
-            document.getElementById('modalBadge').textContent = `TEASER #${teaser.id} • ${released ? 'RELEASED' : 'DEV PREVIEW'}`;
-            document.getElementById('modalTitle').textContent = teaser.title;
-            document.getElementById('modalDate').textContent = teaser.dateLabel;
-            document.getElementById('modalDescription').textContent = teaser.description;
-
-            const visualArea = document.getElementById('modalVisualArea');
-
-            if (teaser.type === 'teaser1') {
-                const ph1 = 'https://placehold.co/1024x576/0E131F/E5C158?text=Ground+Floor+Lobby+%26+Lounge';
-                visualArea.innerHTML = `
-                    <div class="space-y-4">
-                        <div class="flex gap-2">
-                            <button id="tab-photo-btn" onclick="switchTeaser1Tab('photo')" class="px-4 py-2 rounded-xl bg-gold-500 text-obsidian text-xs font-bold transition-all">
-                                Lobby &amp; Lounge Photo
-                            </button>
-                            <button id="tab-blueprint-btn" onclick="switchTeaser1Tab('blueprint')" class="px-4 py-2 rounded-xl bg-white/10 text-slate-300 hover:text-white text-xs font-semibold transition-all">
-                                Ground Floor Blueprint (320 × 220 Studs)
-                            </button>
-                        </div>
-
-                        <div id="teaser1-photo-view" class="rounded-2xl overflow-hidden border border-white/15 bg-navy">
-                            <img src="${teaser.imageSrc}" data-alt-src="${teaser.fallbackSrc}" data-placeholder="${ph1}" alt="${teaser.title}" onerror="handleImageFallback(this)" onclick="openLightbox('${teaser.imageSrc}', '${teaser.fallbackSrc}', '${teaser.imageCaption.replace(/'/g, "\\'")}')" class="w-full max-h-[440px] object-cover cursor-zoom-in">
-                            <div class="p-3.5 bg-obsidian/90 text-xs text-slate-300 flex items-center justify-between gap-2">
-                                <span>${teaser.imageCaption}</span>
-                                <span class="text-gold-400 font-mono shrink-0"><i class="fa-solid fa-expand mr-1"></i>Click to zoom</span>
-                            </div>
-                        </div>
-
-                        <div id="teaser1-blueprint-view" class="hidden rounded-2xl p-5 bg-[#090D18] border border-gold-500/30">
-                            <div class="text-xs font-mono text-gold-300 mb-3">ARCHITECTURAL FOOTPRINT • 320 STUDS WIDE × 220 STUDS LONG</div>
-                            <svg viewBox="0 0 640 440" class="w-full h-auto rounded-xl border border-gold-400/20 bg-[#070B14]">
-                                <!-- Left Wing: The Galaxy Restaurant (80x220) -->
-                                <rect x="10" y="10" width="155" height="420" fill="rgba(212,175,55,0.12)" stroke="#E5C158" stroke-width="2" rx="6"/>
-                                <text x="87" y="215" fill="#F3DC99" font-size="13" font-family="monospace" text-anchor="middle" font-weight="bold">THE GALAXY</text>
-                                <text x="87" y="234" fill="#94A3B8" font-size="10" font-family="monospace" text-anchor="middle">80 × 220 Studs</text>
-
-                                <!-- Center Back Strip: Staff Room & Elevators (160x40) -->
-                                <rect x="170" y="10" width="300" height="75" fill="rgba(56,189,248,0.10)" stroke="#38BDF8" stroke-width="2" rx="6"/>
-                                <text x="320" y="45" fill="#BAE6FD" font-size="12" font-family="monospace" text-anchor="middle" font-weight="bold">STAFF ROOM &amp; ELEVATORS</text>
-                                <text x="320" y="63" fill="#94A3B8" font-size="10" font-family="monospace" text-anchor="middle">160 × 40 Studs</text>
-
-                                <!-- Center Middle: Waiting Lounge (160x52) -->
-                                <rect x="170" y="90" width="300" height="98" fill="rgba(168,85,247,0.10)" stroke="#C084FC" stroke-width="2" rx="6"/>
-                                <text x="320" y="136" fill="#E9D5FF" font-size="12" font-family="monospace" text-anchor="middle" font-weight="bold">WAITING LOUNGE</text>
-                                <text x="320" y="154" fill="#94A3B8" font-size="10" font-family="monospace" text-anchor="middle">160 × 52 Studs</text>
-
-                                <!-- Center Front: Reception & Lobby (160x128) -->
-                                <rect x="170" y="193" width="300" height="237" fill="rgba(16,185,129,0.10)" stroke="#34D399" stroke-width="2" rx="6"/>
-                                <text x="320" y="308" fill="#A7F3D0" font-size="13" font-family="monospace" text-anchor="middle" font-weight="bold">RECEPTION &amp; LOBBY</text>
-                                <text x="320" y="326" fill="#94A3B8" font-size="10" font-family="monospace" text-anchor="middle">160 × 128 Studs</text>
-
-                                <!-- Right Wing: Cafe & Bar (80x220) -->
-                                <rect x="475" y="10" width="155" height="420" fill="rgba(251,146,60,0.12)" stroke="#FB923C" stroke-width="2" rx="6"/>
-                                <text x="552" y="215" fill="#FED7AA" font-size="13" font-family="monospace" text-anchor="middle" font-weight="bold">CAFE &amp; BAR</text>
-                                <text x="552" y="234" fill="#94A3B8" font-size="10" font-family="monospace" text-anchor="middle">80 × 220 Studs</text>
-                            </svg>
-                        </div>
-                    </div>
-                `;
-            } else if (teaser.type === 'teaser2') {
-                const ph2 = 'https://placehold.co/1024x576/0E131F/E5C158?text=Inside+The+Galaxy+Restaurant';
-                visualArea.innerHTML = `
-                    <div class="space-y-4">
-                        <div class="rounded-2xl overflow-hidden border border-white/15 bg-navy">
-                            <img src="${teaser.imageSrc}" data-alt-src="${teaser.fallbackSrc}" data-placeholder="${ph2}" alt="${teaser.title}" onerror="handleImageFallback(this)" onclick="openLightbox('${teaser.imageSrc}', '${teaser.fallbackSrc}', '${teaser.imageCaption.replace(/'/g, "\\'")}')" class="w-full max-h-[440px] object-cover cursor-zoom-in">
-                            <div class="p-3.5 bg-obsidian/90 text-xs text-slate-300 flex items-center justify-between gap-2">
-                                <span>${teaser.imageCaption}</span>
-                                <span class="text-gold-400 font-mono shrink-0"><i class="fa-solid fa-expand mr-1"></i>Click to zoom</span>
-                            </div>
-                        </div>
-
-                        <div class="p-5 rounded-2xl bg-gold-500/10 border border-gold-400/30">
-                            <div class="flex items-center justify-between mb-3">
-                                <span class="font-serif font-bold text-gold-300 text-base">The Galaxy — 3-Star Cosmic Guide Highlights</span>
-                                <span class="text-xs font-mono text-gold-400">★★★ RATED</span>
-                            </div>
-                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
-                                <div class="p-3 rounded-xl bg-obsidian/70 border border-white/10">
-                                    <div class="font-semibold text-white">Nebula Wagyu Steak</div>
-                                    <div class="text-slate-400 mt-0.5">Signature Chef's Tasting Main</div>
-                                </div>
-                                <div class="p-3 rounded-xl bg-obsidian/70 border border-white/10">
-                                    <div class="font-semibold text-white">Starlight Lobster Risotto</div>
-                                    <div class="text-slate-400 mt-0.5">Award-Winning Dinner Selection</div>
-                                </div>
-                                <div class="p-3 rounded-xl bg-obsidian/70 border border-white/10">
-                                    <div class="font-semibold text-white">Eclipse Gold Soufflé</div>
-                                    <div class="text-slate-400 mt-0.5">Artisanal Dessert &amp; Mocktail Pairing</div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                `;
-            } else if (teaser.type === 'teaser3' && teaser.gallery) {
-                visualArea.innerHTML = `
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                        ${teaser.gallery.map(item => {
-                            const phItem = `https://placehold.co/800x450/0E131F/E5C158?text=${encodeURIComponent(item.label)}`;
-                            return `
-                            <div class="rounded-2xl overflow-hidden border border-white/15 bg-navy flex flex-col">
-                                <div class="relative overflow-hidden">
-                                    <img src="${item.src}" data-alt-src="${item.fallbackSrc}" data-placeholder="${phItem}" alt="${item.label}" onerror="handleImageFallback(this)" onclick="openLightbox('${item.src}', '${item.fallbackSrc}', '${item.caption.replace(/'/g, "\\'")}')" class="w-full h-52 object-cover hover:scale-105 transition-transform duration-300 cursor-zoom-in">
-                                    <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-lg bg-obsidian/85 border border-gold-400/40 text-gold-300 text-[11px] font-mono">
-                                        ${item.label}
-                                    </span>
-                                </div>
-                                <div class="p-3.5 bg-obsidian/90 text-xs text-slate-300 flex-1 flex items-center justify-between gap-2">
-                                    <span>${item.caption}</span>
-                                    <button type="button" onclick="openLightbox('${item.src}', '${item.fallbackSrc}', '${item.caption.replace(/'/g, "\\'")}')" class="text-gold-400 hover:text-gold-300 shrink-0" title="Zoom">
-                                        <i class="fa-solid fa-expand"></i>
-                                    </button>
-                                </div>
-                            </div>
-                        `;
-                        }).join('')}
-                    </div>
-                `;
-            } else {
-                visualArea.innerHTML = `
-                    <div class="rounded-2xl p-8 bg-navy border border-gold-400/25 text-center">
-                        <i class="fa-solid ${teaser.icon || 'fa-sparkles'} text-3xl text-gold-400 mb-3"></i>
-                        <div class="font-serif text-xl font-bold text-white mb-1">${teaser.title}</div>
-                        <div class="text-xs font-mono text-gold-300">${teaser.dateLabel}</div>
-                    </div>
-                `;
-            }
-
-            const modal = document.getElementById('teaserModal');
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-        }
-
-        function switchTeaser1Tab(tab) {
-            const photoView = document.getElementById('teaser1-photo-view');
-            const bpView = document.getElementById('teaser1-blueprint-view');
-            const photoBtn = document.getElementById('tab-photo-btn');
-            const bpBtn = document.getElementById('tab-blueprint-btn');
-
-            if (tab === 'photo') {
-                photoView.classList.remove('hidden');
-                bpView.classList.add('hidden');
-                photoBtn.className = 'px-4 py-2 rounded-xl bg-gold-500 text-obsidian text-xs font-bold transition-all';
-                bpBtn.className = 'px-4 py-2 rounded-xl bg-white/10 text-slate-300 hover:text-white text-xs font-semibold transition-all';
-            } else {
-                photoView.classList.add('hidden');
-                bpView.classList.remove('hidden');
-                bpBtn.className = 'px-4 py-2 rounded-xl bg-gold-500 text-obsidian text-xs font-bold transition-all';
-                photoBtn.className = 'px-4 py-2 rounded-xl bg-white/10 text-slate-300 hover:text-white text-xs font-semibold transition-all';
-            }
-        }
-
-        function closeTeaserModal() {
-            const modal = document.getElementById('teaserModal');
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-        }
-
-        function handleImageFallback(img) {
-            const altSrc = img.getAttribute('data-alt-src');
-            if (altSrc && !img.dataset.triedAlt) {
-                img.dataset.triedAlt = 'true';
-                img.src = altSrc;
-                return;
-            }
-            img.onerror = null;
-            img.src = img.getAttribute('data-placeholder') || 'https://placehold.co/800x450/0E131F/E5C158?text=The+Way+Hotel';
-            const notice = document.getElementById('localImageNotice');
-            if (notice) notice.classList.remove('hidden');
-        }
-
-        function openLightbox(src, fallbackSrc, caption) {
-            const img = document.getElementById('lightboxImg');
-            delete img.dataset.triedAlt;
-            img.setAttribute('data-alt-src', fallbackSrc || '');
-            img.setAttribute('data-placeholder', 'https://placehold.co/1280x720/0E131F/E5C158?text=The+Way+Hotel+Screenshot');
-            img.onerror = function() {
-                handleImageFallback(this);
-            };
-            img.src = src;
-            document.getElementById('lightboxCaption').textContent = caption || '';
-            const lb = document.getElementById('lightboxModal');
-            lb.classList.remove('hidden');
-            lb.classList.add('flex');
-        }
-
-        function closeLightbox() {
-            const lb = document.getElementById('lightboxModal');
-            lb.classList.add('hidden');
-            lb.classList.remove('flex');
-        }
-
-        // Backdrop & Escape Key Closing
-        document.getElementById('teaserModal').addEventListener('click', (e) => {
-            if (e.target.id === 'teaserModal') closeTeaserModal();
-        });
-
-        document.getElementById('eraModal').addEventListener('click', (e) => {
-            if (e.target.id === 'eraModal') closeEraModal();
-        });
-
-        document.getElementById('devSettingsModal').addEventListener('click', (e) => {
-            if (e.target.id === 'devSettingsModal') closeDevSettings();
-        });
-
-        window.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape') {
-                closeLightbox();
-                closeTeaserModal();
-                closeEraModal();
-                closeDevSettings();
-            }
-        });
-
-        // Interactive Hotel Heritage Chapters
-        const hotelEras = [
-            {
-                key: 'triple-tree',
-                badge: 'CHAPTER I • LATE 2022',
-                title: 'Triple Tree Hotel (The Beginning)',
-                story: "In late 2022, vendel05 founded Triple Tree Hotel from scratch as a 100% custom-built Roblox experience. Right from day one, PinkArmf0ll was there helping build, test, and shape the project—forming the founding partnership that still powers the hotel today.\n\nAlthough Triple Tree Hotel was our first chapter, its custom architecture and community spirit laid the foundation for everything that followed.",
-                highlights: [
-                    "Founded in late 2022 by vendel05 with PinkArmf0ll helping from the very start.",
-                    "100% custom-built original hotel map created from the ground up.",
-                    "Established our core hospitality community and building style."
-                ]
-            },
-            {
-                key: 'lodge-way',
-                badge: 'CHAPTER II • 2024 EXPANSION',
-                title: 'Lodge Way Hotel (Highways & Ferry Rides)',
-                story: "In 2024, the project entered a bold new era—transitioning into a Travelodge-inspired hotel that gave 'Lodge Way Hotel' (and The Way Hotel) its signature name.\n\nRather than stopping at the hotel doors, vendel05 and PinkArmf0ll expanded the map into a massive open world complete with scenic highways, working ferry rides, and huge exploration routes around the property.",
-                highlights: [
-                    "Inspired by Travelodge, giving The Way Hotel its iconic name.",
-                    "Massive world expansions featuring multi-lane highways and scenic ferry rides.",
-                    "Became one of our most memorable exploration-focused eras."
-                ]
-            },
-            {
-                key: 'modern-era',
-                badge: 'CHAPTER III • 2025 – PRESENT',
-                title: 'The Modern Era (Current Map)',
-                story: "In 2025, we moved into our current hotel map, refining daily check-ins, staff operations, and guest roleplay while our community continued to grow.\n\nThis map has served as our home up to the present day—and while it will soon be retired to make way for the 2027 Grand Rebuild, it helped inspire every upgrade coming next.",
-                highlights: [
-                    "Launched in 2025 and active right up until the 2027 Grand Rebuild transition.",
-                    "Refined reception workflows, guest floors, and staff systems.",
-                    "Served as the testing ground for ideas powering the 2027 flagship hotel."
-                ]
-            },
-            {
-                key: 'rebuild-2027',
-                badge: 'CHAPTER IV • JANUARY 9, 2027',
-                title: 'The 2027 Grand Rebuild',
-                story: "Built once again by vendel05 and PinkArmf0ll, the 2027 Grand Rebuild is our most ambitious custom map yet—constructed on a massive 320 × 220 stud footprint.\n\nWith Floors 1–3 finished, The Galaxy 3-Star restaurant, redesigned Snug, Twin, and Deluxe guest rooms, a 4-lift lobby, separate Mega Gym & Underground Pool facilities, and a Two-Story Disco, doors officially open Saturday, January 9, 2027 at 18:00 GMT.",
-                highlights: [
-                    "320 × 220 stud custom flagship build with Ground Floor, Floors 1–3 finished & Floor 4 Disco.",
-                    "Separate Mega Gym & Wellness Center and Underground Pool & Recovery Deck spaces.",
-                    "Private stress-test week Jan 1–8 ahead of the Jan 9, 2027 Grand Reopening."
-                ]
-            }
-        ];
-        let activeEraIndex = 0;
-
-        function openEraModal(key) {
-            const idx = hotelEras.findIndex(e => e.key === key);
-            if (idx === -1) return;
-            activeEraIndex = idx;
-            renderEraModalContent();
-            const modal = document.getElementById('eraModal');
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-        }
-
-        function renderEraModalContent() {
-            const era = hotelEras[activeEraIndex];
-            document.getElementById('eraModalBadge').textContent = era.badge;
-            document.getElementById('eraModalTitle').textContent = era.title;
-            document.getElementById('eraModalStory').textContent = era.story;
-            document.getElementById('eraModalHighlights').innerHTML = era.highlights
-                .map(h => `<li class="flex items-start gap-2"><i class="fa-solid fa-star text-gold-400 text-[10px] mt-1"></i><span>${h}</span></li>`)
-                .join('');
-        }
-
-        function navigateEra(delta) {
-            activeEraIndex = (activeEraIndex + delta + hotelEras.length) % hotelEras.length;
-            renderEraModalContent();
-        }
-
-        function closeEraModal() {
-            const modal = document.getElementById('eraModal');
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-        }
-
-        function openDevSettings() {
-            syncDevSettingsView();
-            const modal = document.getElementById('devSettingsModal');
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-        }
-
-        function closeDevSettings() {
-            const modal = document.getElementById('devSettingsModal');
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-        }
-
-        function syncDevSettingsView() {
-            const loginForm = document.getElementById('devLoginForm');
-            const editorPanel = document.getElementById('devEditorPanel');
-            if (isDevAuthenticated) {
-                loginForm.classList.add('hidden');
-                editorPanel.classList.remove('hidden');
-                populateDevEditor();
-            } else {
-                loginForm.classList.remove('hidden');
-                editorPanel.classList.add('hidden');
-            }
-        }
-
-        async function handleDevLogin(e) {
-            e.preventDefault();
-            const err = document.getElementById('devLoginError');
-            if (Date.now() < lockoutUntil) {
-                const secs = Math.ceil((lockoutUntil - Date.now()) / 1000);
-                err.textContent = `Too many attempts. Locked for ${secs}s.`;
-                err.classList.remove('hidden');
-                return;
-            }
-
-            const u = document.getElementById('devUserInput').value.trim();
-            const p = document.getElementById('devPassInput').value;
-            const valid = await verifyCredentials(u, p);
-
-            if (valid) {
-                isDevAuthenticated = true;
-                failedAttempts = 0;
-                err.classList.add('hidden');
-                document.getElementById('devPassInput').value = '';
-                syncDevSettingsView();
-            } else {
-                failedAttempts++;
-                if (failedAttempts >= 5) {
-                    lockoutUntil = Date.now() + 30000;
-                    err.textContent = "5 failed attempts. Console locked for 30 seconds.";
-                } else {
-                    err.textContent = `Invalid credentials (${5 - failedAttempts} attempts remaining).`;
-                }
-                err.classList.remove('hidden');
-            }
-        }
-
-        function logoutDev() {
-            isDevAuthenticated = false;
-            syncDevSettingsView();
-        }
-
-        function showDevToast(msg) {
-            const el = document.getElementById('devToastMsg');
-            if (el) el.textContent = msg;
-        }
-
-        function switchDevTab(tab) {
-            ['announcements', 'teasers', 'progress', 'site'].forEach(name => {
-                const pane = document.getElementById(`devPane-${name}`);
-                const btn = document.getElementById(`devTab-${name}`);
-                if (name === tab) {
-                    pane.classList.remove('hidden');
-                    btn.className = 'px-3.5 py-2 rounded-xl bg-gold-500 text-obsidian font-bold text-xs';
-                } else {
-                    pane.className = 'hidden';
-                    btn.className = 'px-3.5 py-2 rounded-xl bg-white/10 text-slate-300 hover:text-white font-semibold text-xs';
-                }
+            const spaces = [
+                { key: 'gym', defaultPct: 70, defaultStatus: 'REVEAL DEC 22' },
+                { key: 'pool', defaultPct: 100, defaultStatus: 'FINISHED • REVEAL DEC 26' },
+                { key: 'galaxy', defaultPct: 100, defaultStatus: '80 × 220 STUDS' },
+                { key: 'disco', defaultPct: 45, defaultStatus: 'REVEAL JAN 3' }
+            ];
+            spaces.forEach(s => {
+                const pct = Math.max(0, Math.min(100, Number(progressData[`${s.key}Pct`] ?? s.defaultPct)));
+                const status = progressData[`${s.key}Status`] ?? s.defaultStatus;
+                const pctEl = document.getElementById(`space-${s.key}-pct`);
+                const barEl = document.getElementById(`space-${s.key}-bar`);
+                const statusEl = document.getElementById(`space-${s.key}-status`);
+                if (pctEl) pctEl.textContent = `${pct}%`;
+                if (barEl) barEl.style.width = `${pct}%`;
+                if (statusEl) statusEl.textContent = status;
             });
         }
 
@@ -1855,17 +1710,82 @@
             document.getElementById('editM3Pct').value = progressData.m3Pct;
             document.getElementById('editM3Desc').value = progressData.m3Desc;
 
+            document.getElementById('editSpaceGymPct').value = progressData.gymPct ?? 70;
+            document.getElementById('editSpaceGymStatus').value = progressData.gymStatus ?? 'REVEAL DEC 22';
+            document.getElementById('editSpacePoolPct').value = progressData.poolPct ?? 100;
+            document.getElementById('editSpacePoolStatus').value = progressData.poolStatus ?? 'FINISHED • REVEAL DEC 26';
+            document.getElementById('editSpaceGalaxyPct').value = progressData.galaxyPct ?? 100;
+            document.getElementById('editSpaceGalaxyStatus').value = progressData.galaxyStatus ?? '80 × 220 STUDS';
+            document.getElementById('editSpaceDiscoPct').value = progressData.discoPct ?? 45;
+            document.getElementById('editSpaceDiscoStatus').value = progressData.discoStatus ?? 'REVEAL JAN 3';
+
             document.getElementById('editRobloxUrl').value = siteSettings.robloxUrl;
             document.getElementById('editDiscordUrl').value = siteSettings.discordUrl;
             document.getElementById('editLaunchIso').value = siteSettings.launchIso;
             syncIsoToPicker(siteSettings.launchIso);
+            populateDevTeaserDropdown();
+        }
 
-            const select = document.getElementById('editTeaserSelect');
-            const prevVal = select.value;
-            select.innerHTML = teasers.map(t => `<option value="${t.id}">Teaser #${t.id} — ${t.shortTitle}</option>`).join('');
-            if (prevVal) select.value = prevVal;
-            loadTeaserIntoEditor();
-            renderAnnouncements();
+        function addNewTeaserSlot() {
+            const title = document.getElementById('newTeaserTitle').value.trim();
+            const rawDate = document.getElementById('newTeaserDate').value;
+            const icon = document.getElementById('newTeaserIcon').value;
+            const desc = document.getElementById('newTeaserDesc').value.trim();
+            if (!title) {
+                showDevToast("Please enter a title for the new teaser slot.");
+                return;
+            }
+            const isoDate = rawDate
+                ? new Date(rawDate + ":00Z").toISOString().replace(".000Z", "Z")
+                : new Date(Date.now() + 86400000).toISOString().replace(".000Z", "Z");
+            const nextId = teasers.reduce((max, item) => Math.max(max, item.id || 0), 0) + 1;
+            const dateLabel = Date.now() >= new Date(isoDate).getTime()
+                ? `Released ${new Date(isoDate).toUTCString().slice(5, 16)}`
+                : `Unlocks ${new Date(isoDate).toUTCString().slice(5, 22)} GMT`;
+
+            teasers.push({
+                id: nextId,
+                title,
+                shortTitle: title,
+                releaseDate: isoDate,
+                dateLabel,
+                icon,
+                type: "locked",
+                description: desc || "New teaser slot scheduled for the 2027 Grand Rebuild shutdown & testing window."
+            });
+
+            localStorage.setItem('twh_teasers_v1', JSON.stringify(teasers));
+            document.getElementById('newTeaserTitle').value = '';
+            document.getElementById('newTeaserDesc').value = '';
+            populateDevEditor();
+            renderTeasers();
+            if (typeof window.syncStateToCloud === "function") {
+                window.syncStateToCloud(`Added Teaser Slot #${nextId} & pushed live!`);
+            } else {
+                showDevToast(`Added Teaser Slot #${nextId}!`);
+            }
+        }
+
+        function saveProgressEdits() {
+            progressData.overallBanner = document.getElementById('editOverallBanner').value.trim() || "Temporary Shutdown: Dec 28 – Jan 9 • Launch On Track!";
+            progressData.m2Pct = Number(document.getElementById('editM2Pct').value) || 0;
+            progressData.m2Status = document.getElementById('editM2Status').value.trim() || "Floor 3 Finished";
+            progressData.m2Desc = document.getElementById('editM2Desc').value.trim();
+            progressData.m3Pct = Number(document.getElementById('editM3Pct').value) || 0;
+            progressData.m3Desc = document.getElementById('editM3Desc').value.trim();
+
+            progressData.gymPct = Number(document.getElementById('editSpaceGymPct').value) || 0;
+            progressData.gymStatus = document.getElementById('editSpaceGymStatus').value.trim();
+            progressData.poolPct = Number(document.getElementById('editSpacePoolPct').value) || 0;
+            progressData.poolStatus = document.getElementById('editSpacePoolStatus').value.trim();
+            progressData.galaxyPct = Number(document.getElementById('editSpaceGalaxyPct').value) || 0;
+            progressData.galaxyStatus = document.getElementById('editSpaceGalaxyStatus').value.trim();
+            progressData.discoPct = Number(document.getElementById('editSpaceDiscoPct').value) || 0;
+            progressData.discoStatus = document.getElementById('editSpaceDiscoStatus').value.trim();
+
+            localStorage.setItem('twh_progress_v1', JSON.stringify(progressData));
+            applyProgressData();
+            showDevToast("All build & space progress saved!");
         }
 
         function postNewAnnouncement() {
