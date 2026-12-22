@@ -81,13 +81,13 @@
                 </div>
             </a>
 
-            <nav class="hidden md:flex items-center gap-8 text-sm text-slate-300">
+            <nav class="hidden md:flex items-center gap-6 lg:gap-8 text-sm text-slate-300">
                 <a href="#countdown" class="hover:text-gold-400 transition-colors">Countdown</a>
                 <a href="#teasers" class="hover:text-gold-400 transition-colors">Teaser Vault</a>
-                <a href="#spaces" class="hover:text-gold-400 transition-colors">Gym, Pool &amp; Spaces</a>
+                <a href="#spaces" class="hover:text-gold-400 transition-colors">Spaces</a>
+                <a href="#devlog" class="hover:text-gold-400 transition-colors">Dev Log</a>
                 <a href="#preorder" class="hover:text-gold-400 transition-colors">VIP Preorder</a>
-                <a href="#history" class="hover:text-gold-400 transition-colors">Our History</a>
-                <a href="#progress" class="hover:text-gold-400 transition-colors">Build Progress</a>
+                <a href="#progress" class="hover:text-gold-400 transition-colors">Progress</a>
             </nav>
 
             <div class="flex items-center gap-2.5">
@@ -99,6 +99,25 @@
                     <i class="fa-solid fa-sliders"></i>
                     <span class="hidden sm:inline">Developer Settings</span>
                 </button>
+            </div>
+        </div>
+
+        <!-- Neat Quick-Jump & Live Status Strip -->
+        <div class="border-t border-white/10 bg-obsidian/75">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex items-center justify-between gap-4 overflow-x-auto text-[11px] font-mono">
+                <div class="flex items-center gap-2 shrink-0">
+                    <a href="#teasers" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-gold-500/15 text-slate-300 hover:text-gold-300 transition-colors">Teasers</a>
+                    <a href="#spaces" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-gold-500/15 text-slate-300 hover:text-gold-300 transition-colors">Gym &amp; Pool</a>
+                    <a href="#devlog" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-gold-500/15 text-slate-300 hover:text-gold-300 transition-colors">Dev Log</a>
+                    <a href="#history" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-gold-500/15 text-slate-300 hover:text-gold-300 transition-colors">History &amp; Poll</a>
+                    <a href="#preorder" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-gold-500/15 text-slate-300 hover:text-gold-300 transition-colors">VIP Pass</a>
+                    <a href="#donations" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-gold-500/15 text-slate-300 hover:text-gold-300 transition-colors">Donations</a>
+                </div>
+                <div class="flex items-center gap-3 text-slate-400 shrink-0">
+                    <span><i class="fa-solid fa-bell text-gold-400 mr-1"></i>Lumina Alarms</span>
+                    <span class="hidden sm:inline">•</span>
+                    <span class="hidden sm:inline text-emerald-300"><i class="fa-solid fa-check-circle mr-1"></i>Main Build 100%</span>
+                </div>
             </div>
         </div>
     </header>
@@ -232,42 +251,43 @@
                     <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white">Mega Gym, Pool &amp; Signature Spaces</h2>
                 </div>
                 <span class="text-xs font-mono text-gold-300 px-3.5 py-2 rounded-xl glass-panel self-start md:self-auto">
-                    4 Dedicated Zones • 320 × 220 Stud Build
+                    Keycard Access • Lumina Alarms • 4-Lift Bank
                 </span>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- 4 Dedicated Space Cards (Mega Gym, Underground Pool, The Galaxy & Neon Disco) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
                 <!-- 1. The Mega Gym & Wellness Center (Dedicated Card) -->
                 <div class="glass-card rounded-3xl p-6 sm:p-7 border-sky-400/25 flex flex-col justify-between">
                     <div>
-                        <div class="flex items-center justify-between gap-3 mb-4">
-                            <span class="px-3 py-1 rounded-full bg-sky-500/15 border border-sky-400/40 text-sky-300 font-mono text-[11px] uppercase tracking-wider">
-                                <i class="fa-solid fa-dumbbell mr-1.5"></i>Zone 01 • Fitness &amp; Wellness
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full bg-sky-500/15 border border-sky-400/40 text-sky-300 font-mono text-[10px] uppercase tracking-wider">
+                                <i class="fa-solid fa-dumbbell mr-1.5"></i>Zone 01 • Fitness
                             </span>
-                            <span class="text-[11px] font-mono text-slate-400">Teaser #4 • Dec 22</span>
+                            <span class="text-[11px] font-mono text-emerald-300">Teaser #4</span>
                         </div>
-                        <h3 class="font-serif text-2xl font-bold text-white mb-2.5">The Mega Gym &amp; Wellness Center</h3>
+                        <h3 class="font-serif text-2xl font-bold text-white mb-2.5">Mega Gym &amp; Wellness</h3>
                         <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4">
-                            A dedicated high-capacity training facility built for workouts, strength sessions, and active roleplay—separate from the pool deck with its own equipment bays and wellness corners.
+                            A dedicated fitness and wellness hall separate from the Underground Pool, equipped with cardio machines, strength racks, and recovery space.
                         </p>
                         <ul class="space-y-2 text-xs text-slate-300">
                             <li class="flex items-start gap-2.5">
                                 <i class="fa-solid fa-check text-sky-400 mt-0.5"></i>
-                                <span><strong class="text-white">Wellness &amp; Stretch Zone:</strong> Quiet recovery and mobility area with hydration access.</span>
+                                <span><strong class="text-white">Strength &amp; Cardio:</strong> Built for workout roleplay, group sessions, and wellness breaks.</span>
                             </li>
                         </ul>
                     </div>
                     <div class="mt-6 pt-4 border-t border-white/10 space-y-2">
                         <div class="flex items-center justify-between text-xs font-mono">
                             <span class="text-sky-300">GYM COMPLETION</span>
-                            <span id="space-gym-pct" class="text-sky-300 font-bold">70%</span>
+                            <span id="space-gym-pct" class="text-emerald-300 font-bold">100%</span>
                         </div>
                         <div class="w-full h-2 rounded-full bg-white/10 overflow-hidden">
-                            <div id="space-gym-bar" class="h-full bg-sky-400 rounded-full transition-all duration-500" style="width: 70%"></div>
+                            <div id="space-gym-bar" class="h-full bg-emerald-400 rounded-full transition-all duration-500" style="width: 100%"></div>
                         </div>
                         <div class="flex items-center justify-between text-[11px] font-mono text-slate-400">
                             <span>SEPARATE FROM POOL</span>
-                            <span id="space-gym-status">REVEAL DEC 22</span>
+                            <span id="space-gym-status">COMPLETE • RELEASED</span>
                         </div>
                     </div>
                 </div>
@@ -302,7 +322,7 @@
                         </div>
                         <div class="flex items-center justify-between text-[11px] font-mono text-slate-400">
                             <span>SEPARATE FROM GYM</span>
-                            <span id="space-pool-status">FINISHED • REVEAL DEC 26</span>
+                            <span id="space-pool-status">COMPLETE • RELEASED</span>
                         </div>
                     </div>
                 </div>
@@ -349,7 +369,7 @@
                             <span class="px-3 py-1 rounded-full bg-fuchsia-500/15 border border-fuchsia-400/40 text-fuchsia-300 font-mono text-[11px] uppercase tracking-wider">
                                 <i class="fa-solid fa-compact-disc mr-1.5"></i>Zone 04 • Floor 4 Nightlife
                             </span>
-                            <span class="text-[11px] font-mono text-slate-400">Teaser #7 • Jan 3</span>
+                            <span class="text-[11px] font-mono text-emerald-300">Complete</span>
                         </div>
                         <h3 class="font-serif text-2xl font-bold text-white mb-2.5">Two-Story Neon Disco</h3>
                         <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4">
@@ -365,14 +385,14 @@
                     <div class="mt-6 pt-4 border-t border-white/10 space-y-2">
                         <div class="flex items-center justify-between text-xs font-mono">
                             <span class="text-fuchsia-300">NEON DISCO COMPLETION</span>
-                            <span id="space-disco-pct" class="text-fuchsia-300 font-bold">45%</span>
+                            <span id="space-disco-pct" class="text-emerald-300 font-bold">100%</span>
                         </div>
                         <div class="w-full h-2 rounded-full bg-white/10 overflow-hidden">
-                            <div id="space-disco-bar" class="h-full bg-fuchsia-400 rounded-full transition-all duration-500" style="width: 45%"></div>
+                            <div id="space-disco-bar" class="h-full bg-emerald-400 rounded-full transition-all duration-500" style="width: 100%"></div>
                         </div>
                         <div class="flex items-center justify-between text-[11px] font-mono text-slate-400">
                             <span>FLOOR 4 AFTER HOURS</span>
-                            <span id="space-disco-status">REVEAL JAN 3</span>
+                            <span id="space-disco-status">COMPLETE</span>
                         </div>
                     </div>
                 </div>
@@ -520,29 +540,15 @@
 
                 <div class="glass-card rounded-2xl p-6 border-emerald-400/35">
                     <div class="flex items-center justify-between text-xs font-mono mb-3">
-                        <span id="m2-status" class="text-emerald-300 uppercase">Floor 3 Finished</span>
-                        <span id="m2-pct-label" class="text-emerald-400 font-bold">100%</span>
-                    </div>
-                    <h3 class="font-serif text-xl font-bold text-white mb-2">Guest Room Floors (1–3) &amp; Lifts</h3>
-                    <div class="w-full h-2 rounded-full bg-white/10 overflow-hidden mb-3">
-                        <div id="m2-bar" class="h-full bg-emerald-400 rounded-full transition-all duration-500" style="width: 100%"></div>
-                    </div>
-                    <p id="m2-desc" class="text-xs text-slate-300 leading-relaxed">
-                        Floors 1, 2, and now Floor 3 guest rooms are finished with keycard doors and Flow² fire alarms wired; Snug, Twin &amp; Deluxe Rooms complete.
-                    </p>
-                </div>
-
-                <div class="glass-card rounded-2xl p-6">
-                    <div class="flex items-center justify-between text-xs font-mono mb-3">
-                        <span class="text-sky-300">MILESTONE 03 • IN PROGRESS</span>
-                        <span class="text-sky-300 font-bold">65%</span>
+                        <span class="text-emerald-300">MILESTONE 03 • COMPLETE</span>
+                        <span class="text-emerald-300 font-bold">100%</span>
                     </div>
                     <h3 class="font-serif text-xl font-bold text-white mb-2">Mega Gym, Pool &amp; Disco</h3>
                     <div class="w-full h-2 rounded-full bg-white/10 overflow-hidden mb-3">
-                        <div id="m3-bar" class="h-full bg-sky-400 rounded-full transition-all duration-500" style="width: 65%"></div>
+                        <div id="m3-bar" class="h-full bg-emerald-400 rounded-full transition-all duration-500" style="width: 100%"></div>
                     </div>
                     <p id="m3-desc" class="text-xs text-slate-300 leading-relaxed">
-                        Separate Mega Gym &amp; Wellness Center, Underground Pool &amp; Recovery Deck, Floor 4 Disco, and private stress-test week (Jan 1–8) ahead of launch.
+                        Mega Gym &amp; Wellness Center, Underground Pool &amp; Recovery Deck, and Two-Story Neon Disco are all 100% complete ahead of the Dec 28 – Jan 9 shutdown &amp; stress-test window.
                     </p>
                 </div>
             </div>
@@ -556,7 +562,7 @@
                     <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white">Guest Room Tiers &amp; Floor Guide</h2>
                 </div>
                 <span class="text-xs font-mono text-gold-300 px-3.5 py-2 rounded-xl glass-panel self-start md:self-auto">
-                    Keycard Access • Flow² Alarms • 4-Lift Bank
+                    Keycard Access • Lumina Alarms • 4-Lift Bank
                 </span>
             </div>
 
@@ -575,7 +581,7 @@
                     </div>
                     <div class="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] font-mono text-gold-300">
                         <span><i class="fa-solid fa-key mr-1.5"></i>Keycard Entry</span>
-                        <span>FLOW² READY</span>
+                        <span>LUMINA READY</span>
                     </div>
                 </div>
 
@@ -592,7 +598,7 @@
                     </div>
                     <div class="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] font-mono text-sky-300">
                         <span><i class="fa-solid fa-users mr-1.5"></i>2 Guests</span>
-                        <span>EXTRA FLOOR SPACE</span>
+                        <span>LUMINA READY</span>
                     </div>
                 </div>
 
@@ -609,7 +615,7 @@
                     </div>
                     <div class="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] font-mono text-emerald-300">
                         <span><i class="fa-solid fa-crown mr-1.5"></i>King + Lounge</span>
-                        <span>COFFEE STATION</span>
+                        <span>LUMINA READY</span>
                     </div>
                 </div>
             </div>
@@ -632,12 +638,118 @@
                     </div>
                     <div class="p-3.5 rounded-xl bg-white/[0.03] border border-emerald-400/25">
                         <div class="font-mono text-emerald-300 font-bold mb-1">FLOOR 3 • FINISHED</div>
-                        <div class="text-slate-300">Completed Guest Wing, Safety &amp; Keycard Systems</div>
+                        <div class="text-slate-300">Completed Guest Wing, Lumina Safety &amp; Keycard Systems</div>
                     </div>
                     <div class="p-3.5 rounded-xl bg-white/[0.03] border border-fuchsia-400/25">
                         <div class="font-mono text-fuchsia-300 font-bold mb-1">FLOOR 4 &amp; BELOW</div>
                         <div class="text-slate-300">Two-Story Neon Disco + Separate Gym &amp; Pool</div>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DETAILED DEVELOPMENT LOG & TECHNICAL SPECS -->
+        <section id="devlog" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+                <div>
+                    <span class="text-xs font-mono uppercase tracking-[0.25em] text-gold-400 block mb-2">Behind The Scenes</span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white">Development Log &amp; Hotel Specs</h2>
+                </div>
+                <span class="px-3.5 py-2 rounded-xl glass-panel border border-emerald-400/35 text-xs font-mono text-emerald-300 self-start md:self-auto">
+                    <i class="fa-solid fa-circle-check mr-1.5"></i>Main Build Complete • Scenic Polish
+                </span>
+            </div>
+
+            <!-- Filter & Search Bar for Dev Log -->
+            <div class="glass-panel rounded-2xl p-4 mb-8 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 border border-white/10">
+                <div class="flex flex-wrap items-center gap-2" id="devLogFilterBtns">
+                    <button type="button" data-filter="all" onclick="setDevLogFilter('all')" class="dev-filter-btn px-3 py-1.5 rounded-xl bg-gold-500 text-obsidian font-bold text-xs">All Entries</button>
+                    <button type="button" data-filter="teaser" onclick="setDevLogFilter('teaser')" class="dev-filter-btn px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-slate-200 font-semibold text-xs">Teasers</button>
+                    <button type="button" data-filter="milestone" onclick="setDevLogFilter('milestone')" class="dev-filter-btn px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-slate-200 font-semibold text-xs">Milestones</button>
+                    <button type="button" data-filter="upcoming" onclick="setDevLogFilter('upcoming')" class="dev-filter-btn px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-slate-200 font-semibold text-xs">Upcoming</button>
+                </div>
+                <div class="relative sm:w-64">
+                    <i class="fa-solid fa-magnifying-glass text-slate-400 text-xs absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                    <input id="devLogSearchInput" type="text" oninput="filterDevLogEntries()" placeholder="Search log (e.g. Lumina, Pool)..." class="w-full pl-9 pr-3 py-1.5 rounded-xl bg-obsidian/80 border border-white/15 text-xs text-white focus:outline-none focus:border-gold-400">
+                </div>
+            </div>
+
+            <!-- Key Development Days Timeline -->
+            <div id="devLogGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mb-10">
+                <div data-category="teaser" class="devlog-card glass-card rounded-2xl p-5 border-white/10">
+                    <div class="flex items-center justify-between text-[11px] font-mono mb-2">
+                        <span class="text-gold-400 font-bold">DEC 12, 2026</span>
+                        <span class="text-emerald-300">TEASER #1</span>
+                    </div>
+                    <h3 class="font-serif text-lg font-bold text-white mb-1.5">Ground Floor &amp; Blueprint Revealed</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        First public look at the 320 × 220 stud footprint featuring the main Reception &amp; Lobby, Waiting Lounge, warm parquet flooring, recessed lighting, and Cafe &amp; Bar wing.
+                    </p>
+                </div>
+
+                <div data-category="teaser" class="devlog-card glass-card rounded-2xl p-5 border-white/10">
+                    <div class="flex items-center justify-between text-[11px] font-mono mb-2">
+                        <span class="text-gold-400 font-bold">DEC 14, 2026</span>
+                        <span class="text-emerald-300">TEASERS #2 &amp; #3</span>
+                    </div>
+                    <h3 class="font-serif text-lg font-bold text-white mb-1.5">The Galaxy, Rooms &amp; 4-Lift Lobby</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Showcased the 3-Star Cosmic Guide fine-dining wing (80 × 220 studs), redesigned Snug, Twin, and Deluxe guest room tiers, and the sleek 4-lift bank with digital kiosks.
+                    </p>
+                </div>
+
+                <div data-category="milestone" class="devlog-card glass-card rounded-2xl p-5 border-white/10">
+                    <div class="flex items-center justify-between text-[11px] font-mono mb-2">
+                        <span class="text-gold-400 font-bold">DEC 17, 2026</span>
+                        <span class="text-emerald-300">MILESTONE</span>
+                    </div>
+                    <h3 class="font-serif text-lg font-bold text-white mb-1.5">Floors 1–3 Guest Rooms Finished</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Completed all guest room wings across Floors 1, 2, and 3—wiring up keycard door access, room phones, interior lighting, and <strong class="text-white">Lumina</strong> fire safety alarms.
+                    </p>
+                </div>
+
+                <div data-category="milestone" class="devlog-card glass-card rounded-2xl p-5 border-white/10">
+                    <div class="flex items-center justify-between text-[11px] font-mono mb-2">
+                        <span class="text-gold-400 font-bold">DEC 18, 2026</span>
+                        <span class="text-cyan-300">MILESTONE</span>
+                    </div>
+                    <h3 class="font-serif text-lg font-bold text-white mb-1.5">Underground Pool 100% Complete</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Wrapped up the standalone Underground Pool &amp; Recovery Deck on the Basement level along with surrounding corridors and lounge alcoves.
+                    </p>
+                </div>
+
+                <div data-category="teaser" class="devlog-card glass-card rounded-2xl p-5 border-white/10">
+                    <div class="flex items-center justify-between text-[11px] font-mono mb-2">
+                        <span class="text-gold-400 font-bold">DEC 21–22, 2026</span>
+                        <span class="text-sky-300">TEASERS #4 &amp; #5</span>
+                    </div>
+                    <h3 class="font-serif text-lg font-bold text-white mb-1.5">Gym &amp; Pool Teasers Released</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Main development reached 100% completion across all primary hotel zones. Released both the Mega Gym &amp; Wellness Center and Underground Pool teasers with full galleries.
+                    </p>
+                </div>
+
+                <div data-category="upcoming" class="devlog-card glass-card rounded-2xl p-5 border-amber-400/30">
+                    <div class="flex items-center justify-between text-[11px] font-mono mb-2">
+                        <span class="text-amber-300 font-bold">DEC 28 – JAN 9</span>
+                        <span class="text-amber-300">UPCOMING</span>
+                    </div>
+                    <h3 class="font-serif text-lg font-bold text-white mb-1.5">Final Shutdown &amp; Stress Testing</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        The 2025 map closes for 12 days of final bug squashing, scenic easter eggs, lighting polish, and private stress-tests ahead of the <strong class="text-gold-300">18:00 GMT</strong> reopening.
+                    </p>
+                </div>
+            </div>
+            <p id="devLogEmptyMsg" class="hidden text-center text-xs font-mono text-slate-400 py-6">No development log entries match your filter.</p>
+                    <div class="font-serif text-base font-bold text-white mb-1">Preset Audio System</div>
+                    <div class="text-xs text-slate-300 leading-relaxed">Dedicated Lo-Fi, Pop, and seasonal Christmas playlists wired across hotel lounges and events.</div>
+                </div>
+                <div class="p-5 rounded-2xl glass-panel border border-white/10">
+                    <div class="text-emerald-400 text-lg mb-2"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div class="font-serif text-base font-bold text-white mb-1">VIP &amp; Group Access</div>
+                    <div class="text-xs text-slate-300 leading-relaxed">Automated gamepass &amp; group rank doors protecting The Lounge, VIP perks, and staff zones.</div>
                 </div>
             </div>
         </section>
@@ -711,6 +823,143 @@
                         <a href="https://www.roblox.com/game-pass/2125273700/PREORDER-Executive-VIP-Pass" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-gold-400 to-gold-600 text-obsidian font-bold text-xs sm:text-sm tracking-wide shadow-lg hover:brightness-110 transition-all flex items-center justify-center gap-2">
                             <i class="fa-solid fa-up-right-from-square"></i>
                             <span>Preorder on Roblox</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DONATIONS & SUPPORTER SECURITY SECTION -->
+        <section id="donations" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+                <div>
+                    <span class="text-xs font-mono uppercase tracking-[0.25em] text-gold-400 block mb-2">Support The Rebuild</span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white">Donations &amp; Supporter Security</h2>
+                </div>
+                <span class="px-3.5 py-2 rounded-xl glass-panel border border-emerald-400/35 text-xs font-mono text-emerald-300 self-start md:self-auto">
+                    <i class="fa-solid fa-shield-halved mr-1.5"></i>Super Secure • Official Channels Only
+                </span>
+            </div>
+
+            <!-- Security Guarantee Banner -->
+            <div class="glass-panel rounded-3xl p-6 sm:p-7 mb-8 border border-emerald-400/30 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-5">
+                <div class="space-y-1.5 max-w-3xl">
+                    <div class="text-xs font-mono uppercase tracking-widest text-emerald-300">
+                        <i class="fa-solid fa-lock mr-1.5"></i>Super Secure Supporter Process
+                    </div>
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-white">Your Codes &amp; Donations Stay Protected</h3>
+                    <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                        Donations are completely optional and help fund development, hosting, and events for <strong class="text-white">The Way Hotel</strong>. Never post gift card codes in public chat or DMs—always open a private <strong class="text-gold-300">Discord ticket</strong> so staff can handle custom amounts and gift cards safely.
+                    </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+                    <span class="px-3 py-1.5 rounded-xl bg-emerald-500/15 border border-emerald-400/30 text-[11px] font-mono text-emerald-300">
+                        <i class="fa-solid fa-check mr-1"></i>Private Ticket Only
+                    </span>
+                    <span class="px-3 py-1.5 rounded-xl bg-gold-500/15 border border-gold-400/30 text-[11px] font-mono text-gold-300">
+                        <i class="fa-solid fa-star mr-1"></i>Optional Support
+                    </span>
+                </div>
+            </div>
+
+            <!-- 2 Ways to Donate: Donation Passes & Gift Card / Custom Ticket -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- Way 1: Roblox Donation Passes -->
+                <div class="glass-card rounded-3xl p-6 sm:p-8 border-gold-400/30 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full bg-gold-500/15 border border-gold-400/40 text-gold-300 font-mono text-[10px] uppercase tracking-wider">
+                                <i class="fa-solid fa-ticket mr-1.5"></i>Way 01 • Donation Passes
+                            </span>
+                            <span class="text-[11px] font-mono text-emerald-300">Instant Roblox Checkout</span>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-white mb-2.5">Buy a Donation Pass</h3>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-6">
+                            Want a quick, direct way to support the hotel on Roblox? Pick one of our official donation passes below—no ticket needed for standard pass tiers.
+                        </p>
+
+                        <div class="space-y-3">
+                            <a href="https://www.roblox.com/game-pass/2132532756/Donation-100-Robux" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-white/[0.03] hover:bg-gold-500/10 border border-white/10 hover:border-gold-400/50 transition-all flex items-center justify-between gap-4 group">
+                                <div>
+                                    <div class="text-sm font-bold text-white group-hover:text-gold-300 transition-colors">100 Robux Donation Pass</div>
+                                    <div class="text-[11px] font-mono text-slate-400">Pass ID #2132532756 • Supporter Tip</div>
+                                </div>
+                                <span class="px-3.5 py-2 rounded-xl bg-gold-500/20 border border-gold-400/40 text-gold-300 font-mono font-bold text-xs shrink-0">
+                                    100 R$ <i class="fa-solid fa-up-right-from-square ml-1"></i>
+                                </span>
+                            </a>
+
+                            <a href="https://www.roblox.com/game-pass/2130121311/Donation-500-Robux" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-white/[0.03] hover:bg-gold-500/10 border border-white/10 hover:border-gold-400/50 transition-all flex items-center justify-between gap-4 group">
+                                <div>
+                                    <div class="text-sm font-bold text-white group-hover:text-gold-300 transition-colors">500 Robux Donation Pass</div>
+                                    <div class="text-[11px] font-mono text-slate-400">Pass ID #2130121311 • Generous Supporter</div>
+                                </div>
+                                <span class="px-3.5 py-2 rounded-xl bg-gold-500/20 border border-gold-400/40 text-gold-300 font-mono font-bold text-xs shrink-0">
+                                    500 R$ <i class="fa-solid fa-up-right-from-square ml-1"></i>
+                                </span>
+                            </a>
+
+                            <a href="https://www.roblox.com/game-pass/2129235046/Donation-1k-Robux" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-white/[0.03] hover:bg-gold-500/10 border border-white/10 hover:border-gold-400/50 transition-all flex items-center justify-between gap-4 group">
+                                <div>
+                                    <div class="text-sm font-bold text-white group-hover:text-gold-300 transition-colors">1,000 Robux Donation Pass</div>
+                                    <div class="text-[11px] font-mono text-slate-400">Pass ID #2129235046 • Major Backer</div>
+                                </div>
+                                <span class="px-3.5 py-2 rounded-xl bg-gold-500/20 border border-gold-400/40 text-gold-300 font-mono font-bold text-xs shrink-0">
+                                    1,000 R$ <i class="fa-solid fa-up-right-from-square ml-1"></i>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-4 border-t border-white/10 text-[11px] font-mono text-slate-400 flex items-center justify-between">
+                        <span>OFFICIAL ROBLOX PASSES</span>
+                        <span class="text-gold-300">100 / 500 / 1K R$</span>
+                    </div>
+                </div>
+
+                <!-- Way 2: Gift Card Code or Specific Amount via Discord Ticket -->
+                <div class="glass-card rounded-3xl p-6 sm:p-8 border-sky-400/30 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full bg-sky-500/15 border border-sky-400/40 text-sky-300 font-mono text-[10px] uppercase tracking-wider">
+                                <i class="fa-solid fa-gift mr-1.5"></i>Way 02 • Gift Card or Custom Amount
+                            </span>
+                            <span class="text-[11px] font-mono text-sky-300">Discord Ticket</span>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-white mb-2.5">Gift Card Code or Specific Amount</h3>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-5">
+                            Want to donate using a <strong class="text-white">gift card code</strong> or donate a <strong class="text-gold-300">specific custom amount</strong>? Open a private ticket on our Discord server so leadership can assist you securely.
+                        </p>
+
+                        <ul class="space-y-3 text-xs text-slate-200 mb-6">
+                            <li class="p-3.5 rounded-2xl bg-white/[0.03] border border-white/10 flex items-start gap-3">
+                                <i class="fa-solid fa-ticket text-sky-400 mt-0.5"></i>
+                                <div>
+                                    <strong class="text-white">Specific Donation Amount:</strong> Open a ticket in Discord if you want to donate a custom amount that isn't listed as a standard pass.
+                                </div>
+                            </li>
+                            <li class="p-3.5 rounded-2xl bg-white/[0.03] border border-white/10 flex items-start gap-3">
+                                <i class="fa-solid fa-key text-gold-400 mt-0.5"></i>
+                                <div>
+                                    <strong class="text-white">Gift Card Code:</strong> Open a private Discord ticket to coordinate your gift card donation safely—never share unused codes publicly.
+                                </div>
+                            </li>
+                            <li class="p-3.5 rounded-2xl bg-emerald-500/[0.06] border border-emerald-400/25 flex items-start gap-3">
+                                <i class="fa-solid fa-shield-check text-emerald-400 mt-0.5"></i>
+                                <div>
+                                    <strong class="text-emerald-300">Super Secure Verification:</strong> Tickets keep your details private between you and authorized hotel staff.
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="pt-4 border-t border-white/10 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+                        <div class="text-[11px] font-mono text-slate-400">
+                            PRIVATE SUPPORT • <span class="text-sky-300">DISCORD TICKET</span>
+                        </div>
+                        <a href="https://discord.gg/z5a7b33rtP" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-2xl bg-gradient-to-r from-sky-400 to-blue-600 text-white font-bold text-xs tracking-wide shadow-lg hover:brightness-110 transition-all flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-discord"></i>
+                            <span>Open Ticket on Discord</span>
                         </a>
                     </div>
                 </div>
@@ -1152,36 +1401,24 @@
                 id: 4,
                 title: "The Mega Gym & Wellness Center",
                 shortTitle: "The Mega Gym & Wellness Center",
-                releaseDate: "2026-12-22T18:00:00Z",
-                dateLabel: "Unlocks Dec 22, 2026 • 18:00 GMT",
+                releaseDate: "2026-12-22T17:00:00Z",
+                dateLabel: "Released Dec 22, 2026",
                 icon: "fa-dumbbell",
                 imageSrc: "https://cdn.discordapp.com/attachments/1208957663615123526/1584854320057290792/Screenshot_2026-12-19_at_12.47.09.png?ex=6b2b8a1b&is=6b2a389b&hm=3d6d289e2d04867912cebf38e7f9024793bb002f4addbb10931ee790131b2a07&",
                 imageCaption: "The Mega Gym & Wellness Center — inside look.",
                 type: "teaser4",
-                gallery: [
-                    {
-                        src: "https://cdn.discordapp.com/attachments/1208957663615123526/1584854320057290792/Screenshot_2026-12-19_at_12.47.09.png?ex=6b2b8a1b&is=6b2a389b&hm=3d6d289e2d04867912cebf38e7f9024793bb002f4addbb10931ee790131b2a07&",
-                        fallbackSrc: "",
-                        label: "Mega Gym — View 1",
-                        caption: "The Mega Gym & Wellness Center — View 1."
-                    },
-                    {
-                        src: "https://media.discordapp.net/attachments/1208957663615123526/1584854289829072976/image.png?ex=6b2b8a13&is=6b2a3893&hm=fe4f0292eca9aa7ba6d572582be9586bb2838f82ea022ce8d7fc1ae56d264200&format=webp&quality=lossless&width=1280&height=601",
-                        fallbackSrc: "",
-                        label: "Mega Gym — View 2",
-                        caption: "The Mega Gym & Wellness Center — View 2."
-                    }
-                ],
                 description: "Dedicated showcase for The Mega Gym & Wellness Center—separate from the Underground Pool, featuring cardio equipment, strength racks, and recovery spaces."
             },
             {
                 id: 5,
                 title: "The Underground Pool & Recovery Deck",
                 shortTitle: "The Underground Pool & Recovery Deck",
-                releaseDate: "2026-12-26T18:00:00Z",
-                dateLabel: "Unlocks Dec 26, 2026 • 18:00 GMT",
+                releaseDate: "2026-12-22T17:00:00Z",
+                dateLabel: "Released Dec 22, 2026",
                 icon: "fa-water-ladder",
-                type: "locked",
+                imageSrc: "https://cdn.discordapp.com/attachments/1208957663615123526/1584854289829072976/image.png?ex=6b2b8a13&is=6b2a3893&hm=fe4f0292eca9aa7ba6d572582be9586bb2838f82ea022ce8d7fc1ae56d264200&",
+                imageCaption: "The Underground Pool & Recovery Deck — inside look.",
+                type: "teaser5",
                 description: "Dedicated showcase for The Underground Pool & Recovery Deck—a separate aquatic and relaxation zone with poolside seating and recovery lounges."
             },
             {
@@ -1268,7 +1505,7 @@
         let announcements = JSON.parse(localStorage.getItem('twh_announcements_v1')) || JSON.parse(JSON.stringify(defaultAnnouncements));
         let siteSettings = JSON.parse(localStorage.getItem('twh_site_v1')) || {
             robloxUrl: "https://www.roblox.com",
-            discordUrl: "https://discord.com",
+            discordUrl: "https://discord.gg/z5a7b33rtP",
             launchIso: DEFAULT_LAUNCH_ISO
         };
         let hypeCount = Number(localStorage.getItem('twh_hype_count')) || 128;
@@ -1283,20 +1520,20 @@
         let vipPreorderCount = Number(localStorage.getItem('twh_vip_preorder_count')) || 19;
         let savedVipUsername = localStorage.getItem('twh_vip_username') || '';
         let progressData = JSON.parse(localStorage.getItem('twh_progress_v1')) || {
-            overallBanner: "Temporary Shutdown: Dec 28 – Jan 9 • Launch On Track!",
+            overallBanner: "All Major Build Areas Complete • Shutdown Dec 28 – Jan 9",
             m2Pct: 100,
             m2Status: "Floor 3 Finished",
-            m2Desc: "Floors 1, 2, and now Floor 3 guest rooms are finished with keycard doors and Flow² fire alarms wired; Snug, Twin & Deluxe Rooms complete.",
-            m3Pct: 65,
-            m3Desc: "Separate Mega Gym & Wellness Center, Underground Pool & Recovery Deck, Floor 4 Disco, and private shutdown/stress-test window (Dec 28–Jan 9) ahead of launch.",
-            gymPct: 70,
-            gymStatus: "REVEAL DEC 22",
+            m2Desc: "Floors 1, 2, and now Floor 3 guest rooms are finished with keycard doors and Lumina fire alarms wired; Snug, Twin & Deluxe Rooms complete.",
+            m3Pct: 100,
+            m3Desc: "Mega Gym & Wellness Center, Underground Pool & Recovery Deck, and Two-Story Neon Disco are all 100% complete ahead of the Dec 28 – Jan 9 shutdown & stress-test window.",
+            gymPct: 100,
+            gymStatus: "COMPLETE • RELEASED",
             poolPct: 100,
-            poolStatus: "FINISHED • REVEAL DEC 26",
+            poolStatus: "COMPLETE • RELEASED",
             galaxyPct: 100,
-            galaxyStatus: "80 × 220 STUDS",
-            discoPct: 45,
-            discoStatus: "REVEAL JAN 3"
+            galaxyStatus: "COMPLETE • 80 × 220 STUDS",
+            discoPct: 100,
+            discoStatus: "COMPLETE"
         };
 
         function applySiteSettings() {
@@ -1912,14 +2149,14 @@
             announcements = JSON.parse(JSON.stringify(defaultAnnouncements));
             siteSettings = {
                 robloxUrl: "https://www.roblox.com",
-                discordUrl: "https://discord.com",
+                discordUrl: "https://discord.gg/z5a7b33rtP",
                 launchIso: DEFAULT_LAUNCH_ISO
             };
             progressData = {
                 overallBanner: "January 9, 2027 Launch On Track — Floor 3 Finished!",
                 m2Pct: 100,
                 m2Status: "Floor 3 Finished",
-                m2Desc: "Floors 1, 2, and now Floor 3 guest rooms are finished with keycard doors and Flow² fire alarms wired; Snug, Twin & Deluxe Rooms complete.",
+                m2Desc: "Floors 1, 2, and now Floor 3 guest rooms are finished with keycard doors and Lumina fire alarms wired; Snug, Twin & Deluxe Rooms complete.",
                 m3Pct: 65,
                 m3Desc: "Separate Mega Gym & Wellness Center, Underground Pool & Recovery Deck, Floor 4 Disco, and private stress-test week (Jan 1–8) ahead of launch."
             };
@@ -2251,6 +2488,39 @@
             localStorage.setItem('twh_poll_choice', userPollChoice);
             localStorage.setItem('twh_poll_votes', JSON.stringify(pollVotes));
             renderGuestPoll();
+        }
+
+        let activeDevLogFilter = 'all';
+
+        function setDevLogFilter(category) {
+            activeDevLogFilter = category;
+            document.querySelectorAll('.dev-filter-btn').forEach(btn => {
+                const isActive = btn.getAttribute('data-filter') === category;
+                btn.className = isActive
+                    ? 'dev-filter-btn px-3 py-1.5 rounded-xl bg-gold-500 text-obsidian font-bold text-xs'
+                    : 'dev-filter-btn px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-slate-200 font-semibold text-xs';
+            });
+            filterDevLogEntries();
+        }
+
+        function filterDevLogEntries() {
+            const input = document.getElementById('devLogSearchInput');
+            const query = (input ? input.value : '').trim().toLowerCase();
+            const cards = document.querySelectorAll('#devLogGrid .devlog-card');
+            let visibleCount = 0;
+
+            cards.forEach(card => {
+                const cat = card.getAttribute('data-category') || 'all';
+                const text = (card.textContent || '').toLowerCase();
+                const matchesCat = activeDevLogFilter === 'all' || cat === activeDevLogFilter;
+                const matchesQuery = !query || text.includes(query);
+                const show = matchesCat && matchesQuery;
+                card.classList.toggle('hidden', !show);
+                if (show) visibleCount++;
+            });
+
+            const emptyMsg = document.getElementById('devLogEmptyMsg');
+            if (emptyMsg) emptyMsg.classList.toggle('hidden', visibleCount > 0);
         }
 
         function initWayHotelPage() {
